@@ -297,9 +297,10 @@ th,td{overflow-wrap:anywhere;word-break:normal}
 .kc h4{gap:8px;align-items:center;min-height:42px}
 .kc-desc{font-size:.72rem;color:var(--muted);line-height:1.4;margin:-3px 0 10px}
 .kc-empty{padding:16px 8px;border:1px dashed var(--line);border-radius:9px;text-align:center;color:var(--muted);font-size:.76rem;line-height:1.45}
-.kd{background:var(--card);box-shadow:0 2px 3px rgba(15,23,42,.035);padding:12px}
+.eq-orderbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--line)}.eq-order-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.eq-order-actions .btn{min-width:34px;min-height:30px;padding:5px 9px}.eq-order-actions .btn:disabled{opacity:.35;cursor:not-allowed;transform:none;box-shadow:none}.kd{background:var(--card);box-shadow:0 2px 3px rgba(15,23,42,.035);padding:12px}
 .kd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:7px;flex-wrap:wrap}
 .kd-meta{margin-top:9px;padding-top:8px;border-top:1px solid var(--line);font-size:.75rem;line-height:1.55;color:var(--muted)}
+.kd-work{margin-top:8px;padding:8px 9px;border:1px solid var(--line);border-radius:8px;background:var(--th);font-size:.73rem;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}.kd-work b{color:var(--text)}
 .kd-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .kd-actions .btn{margin:0;white-space:normal}
 .kd-actions .btn-s{padding:6px 9px}
@@ -616,6 +617,99 @@ input[type=checkbox],input[type=radio]{accent-color:var(--p)}
 @keyframes agendaIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.cal-note{animation:none}}
 
+
+/* v10 — identidade institucional e refinamento de operação */
+:root{--ink:#17243a;--accent-soft:color-mix(in srgb,var(--p) 9%,var(--card));--surface-shadow:0 12px 34px rgba(15,23,42,.055)}
+body{letter-spacing:.002em}
+aside{background:linear-gradient(180deg,#101b2c 0%,#0c1524 100%);border-right:1px solid rgba(148,163,184,.12)}
+.brand{padding-top:25px}
+.menu a{border:1px solid transparent;min-height:43px}
+.menu a.active{background:linear-gradient(90deg,color-mix(in srgb,var(--p) 28%,transparent),rgba(255,255,255,.035));border-color:rgba(255,255,255,.07)}
+header{min-height:64px;align-items:center;box-shadow:0 2px 12px rgba(15,23,42,.025)}
+.content{background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 97%,white) 0%,var(--bg) 220px)}
+.top h2,.top h3{letter-spacing:-.025em;color:var(--ink)}
+.card,.kpi,.prod-metric,.secbox,.pnl,.vid{box-shadow:var(--surface-shadow)}
+.card{border-radius:14px}
+th{letter-spacing:.045em;text-transform:uppercase}
+.f{gap:8px}
+.f>label{position:static!important;z-index:auto!important;opacity:1!important;background:transparent!important;color:var(--muted)!important;line-height:1.4;white-space:normal;overflow-wrap:anywhere;margin-bottom:1px}
+.f:focus-within>label{color:var(--p)!important}
+.f>input,.f>select,.f>textarea,.f .nx-select-trigger{background:var(--card)!important;color:var(--text)!important;border:1px solid var(--line)!important;opacity:1!important;box-shadow:0 1px 2px rgba(15,23,42,.025)}
+.f>input:focus,.f>select:focus,.f>textarea:focus,.f .nx-select-trigger:focus-visible{border-color:var(--p)!important;box-shadow:0 0 0 3px var(--focus-ring)!important}
+.f .nx-native-select{opacity:0!important}
+.nx-select-trigger{min-height:44px!important;width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 13px;border-radius:10px;background:var(--card);color:var(--text);text-align:left}
+.nx-select-menu{z-index:10000!important;background:var(--card)!important;color:var(--text)!important;border:1px solid var(--line)!important;box-shadow:0 18px 45px rgba(15,23,42,.2)!important}
+.nx-select-option{color:var(--text)!important}
+.nx-select-option:hover,.nx-select-option.is-selected{background:var(--p-bg)!important;color:var(--p)!important}
+.secbox{border-radius:0 0 12px 12px;padding:24px}
+.sec{border-radius:12px 12px 0 0;letter-spacing:.045em}
+.btn{border-radius:11px;min-height:38px}
+.btn-o{background:var(--card)}
+.prod-metrics{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.kb{align-items:stretch;padding:4px 3px 16px;scroll-snap-type:x proximity}
+.kc{scroll-snap-align:start;min-height:330px}
+.kd{cursor:grab}
+.kd-product{font-size:.79rem;line-height:1.4;color:var(--muted);margin-top:5px;overflow-wrap:anywhere}
+.kd-meta{display:grid;gap:4px}
+.incb-panel{border:1px solid var(--line);background:var(--th);border-radius:12px;padding:14px;margin:0 0 18px}
+.incb-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:10px}
+.incb-head b{display:block;font-size:.77rem;letter-spacing:.06em;color:var(--text)}
+.incb-head small{display:block;color:var(--muted);font-size:.74rem;margin-top:4px;max-width:650px;line-height:1.45}
+.incb-row{display:grid;grid-template-columns:1.4fr .8fr 1fr .55fr .7fr auto;gap:9px;align-items:end;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;margin:8px 0}
+.incb-row .f label{font-size:.7rem!important}
+.incb-row input,.incb-row select{height:39px;font-size:.8rem;padding:0 9px}
+.institutional-page{max-width:1500px;margin:0 auto;color:var(--text)}
+.inst-hero{position:relative;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.8fr);gap:34px;align-items:center;min-height:350px;padding:clamp(28px,5vw,62px);overflow:hidden;border-radius:24px;background:linear-gradient(118deg,#111e32 0%,#192d48 57%,#233f61 100%);color:#fff;box-shadow:0 20px 55px rgba(15,23,42,.16)}
+.inst-hero:before{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-135px;top:-190px;box-shadow:0 0 0 30px rgba(255,255,255,.025),0 0 0 70px rgba(255,255,255,.018);pointer-events:none}
+.inst-hero-copy,.inst-brand-panel{position:relative;z-index:1;min-width:0}
+.inst-eyebrow,.inst-kicker{display:inline-block;font-size:.69rem;font-weight:800;letter-spacing:.18em;color:#91a9c9}
+.inst-hero h1{font-size:clamp(2.25rem,5vw,4.1rem);line-height:1.02;letter-spacing:-.055em;max-width:740px;margin:18px 0}
+.inst-hero-copy p{max-width:650px;color:#cfdae8;line-height:1.75;font-size:1rem}
+.inst-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
+.inst-hero .btn{min-height:44px;padding:11px 18px}
+.inst-hero .btn-o{color:#fff;border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.06)}
+.inst-brand-panel{justify-self:end;width:min(100%,300px);padding:25px;border:1px solid rgba(255,255,255,.18);border-radius:18px;background:rgba(255,255,255,.07);backdrop-filter:blur(10px)}
+.inst-logo{display:grid;place-items:center;min-height:100px;padding:14px;border-radius:13px;background:#fff}
+.inst-logo img{max-width:100%;max-height:86px;object-fit:contain}
+.inst-brand-panel>span{display:block;margin:17px 0 13px;font-size:.62rem;letter-spacing:.2em;color:#b7c9df;text-align:center}
+.inst-brand-line{height:1px;background:rgba(255,255,255,.2);margin-bottom:14px}
+.inst-brand-panel strong{font-size:.94rem;line-height:1.5;display:block;text-align:center;font-weight:650}
+.inst-hero-orbit{position:absolute;right:16%;bottom:-270px;width:380px;height:380px;border:1px solid rgba(255,255,255,.07);border-radius:50%;pointer-events:none}
+.inst-intro{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;padding:64px 2px 58px;align-items:start}
+.inst-intro h2,.inst-section-head h2,.inst-method h2,.inst-contact h2{font-size:clamp(1.55rem,2.8vw,2.25rem);letter-spacing:-.04em;line-height:1.15;margin-top:12px;color:var(--ink)}
+.inst-intro p,.inst-section-head p,.inst-method p{line-height:1.8;color:var(--muted);font-size:.92rem}
+.inst-muted{font-size:.79rem!important;margin-top:12px;padding-left:13px;border-left:3px solid var(--p);line-height:1.6!important}
+.inst-services{padding:36px 0 58px;border-top:1px solid var(--line)}
+.inst-section-head{display:flex;justify-content:space-between;gap:25px;align-items:end;margin-bottom:24px}
+.inst-section-head p{max-width:390px}
+.inst-service-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.inst-service{position:relative;padding:22px 19px 19px;border:1px solid var(--line);border-radius:15px;background:var(--card);min-height:260px;box-shadow:var(--surface-shadow);transition:transform .22s,border-color .22s,box-shadow .22s}
+.inst-service:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--p) 50%,var(--line));box-shadow:0 16px 38px rgba(15,23,42,.09)}
+.inst-number{position:absolute;right:18px;top:17px;font-size:.7rem;color:var(--muted);font-weight:800;letter-spacing:.1em}
+.inst-service-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:var(--p-bg);color:var(--p);font-size:1.55rem;margin-bottom:19px}
+.inst-service h3{font-size:1rem;color:var(--ink);margin-bottom:10px}
+.inst-service p{font-size:.82rem;line-height:1.65;color:var(--muted);min-height:80px}
+.inst-service button{margin-top:14px;background:none;border:0;color:var(--p);font:700 .8rem/1.2 'Segoe UI',Tahoma,sans-serif;cursor:pointer;padding:7px 0}
+.inst-service button b{margin-left:5px}
+.inst-method{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;padding:36px clamp(22px,4vw,48px);border-radius:20px;background:var(--accent-soft);border:1px solid var(--line)}
+.inst-method-copy p{margin:17px 0 21px;max-width:650px}
+.inst-method-list{display:grid;align-content:center;gap:8px}
+.inst-method-list>div{display:flex;align-items:flex-start;gap:16px;padding:15px;border-bottom:1px solid var(--line)}
+.inst-method-list>div:last-child{border-bottom:0}
+.inst-method-list>div>b{font-size:.75rem;color:var(--p);letter-spacing:.08em;padding-top:2px}
+.inst-method-list strong,.inst-method-list small{display:block}
+.inst-method-list strong{font-size:.88rem;color:var(--ink)}
+.inst-method-list small{font-size:.77rem;line-height:1.5;color:var(--muted);margin-top:4px}
+.inst-contact{display:flex;justify-content:space-between;gap:30px;align-items:center;padding:55px 2px 38px}
+.inst-contact h2{font-size:1.6rem}
+.inst-contact p{font-size:.8rem;color:var(--muted);margin-top:9px;line-height:1.6}
+.inst-contact-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.inst-contact-actions a{font-size:.82rem;color:var(--p);text-decoration:none}
+.inst-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:18px 0 4px;border-top:1px solid var(--line);font-size:.7rem;color:var(--muted)}
+@media(max-width:1050px){.inst-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.incb-row{grid-template-columns:repeat(3,minmax(0,1fr))}.inst-hero{grid-template-columns:minmax(0,1.3fr) minmax(230px,.7fr)}}
+@media(max-width:760px){.inst-hero{grid-template-columns:1fr;padding:28px 22px;gap:25px}.inst-brand-panel{justify-self:stretch;width:100%;max-width:340px}.inst-intro,.inst-method{grid-template-columns:1fr;gap:18px;padding:38px 4px}.inst-section-head,.inst-contact{align-items:flex-start;flex-direction:column}.inst-section-head p{max-width:none}.inst-service-grid{grid-template-columns:1fr}.inst-service{min-height:0}.inst-service p{min-height:0}.inst-contact-actions{justify-content:flex-start}.incb-row{grid-template-columns:1fr 1fr}.incb-row .btn{grid-column:1/-1;justify-self:start}.secbox{padding:16px 13px}.kb{grid-auto-columns:minmax(270px,88vw)}}
+@media(prefers-reduced-motion:reduce){.inst-service{transition:none}}
+
 </style>
 </head>
 <body onload="initSystem()">
@@ -626,6 +720,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--p)}
 <header><div class="header-navigation"><button class="home-btn" type="button" onclick="switchTab('dashboard',true)" title="Voltar à visão geral" aria-label="Voltar à visão geral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Início</span></button><span class="breadcrumb"><span>Nexus</span><i aria-hidden="true">/</i><strong id="crumb">Visão Geral</strong></span></div><div class="header-actions"><strong id="hdr-lab" style="color:var(--text)"></strong><button class="ib" id="tema-btn" onclick="toggleTema()" title="Alternar tema" aria-label="Alternar tema">🌙</button></div></header>
 <div class="content">
 
+<div id="institucional" class="tab"></div>
 <div id="dashboard" class="tab">
   <div class="top"><div><h2>Visão geral</h2></div></div>
   <div id="boas"></div>
@@ -790,7 +885,7 @@ const UNIDADES={
 const AREA_MAP={'Tensão elétrica':'Elétrica','Corrente elétrica':'Elétrica','Resistência elétrica':'Elétrica','Potência elétrica':'Elétrica','Capacitância':'Elétrica','Indutância':'Elétrica','Frequência':'Tempo e Frequência','Tempo':'Tempo e Frequência','Massa':'Massa/Volume','Volume':'Volume e Vazão','Vazão':'Volume e Vazão','Força':'Força e Torque','Torque':'Força e Torque','Química':'Química / Físico-Química','Acústica':'Acústica e Vibração','Vibração':'Acústica e Vibração','Velocidade':'Velocidade e Aceleração','Densidade':'Viscosidade e Densidade','Viscosidade':'Viscosidade e Densidade','Energia':'Elétrica','Elétrica':'Elétrica'};
 const areaCanon=a=>AREA_MAP[a]||a;
 const AMB=[['t','Temperatura','°C'],['u','Umidade','% RH'],['p','Pressão','hPa']];
-const TITULOS={dashboard:'Visão Geral',calibracao:'Nova Calibração',equipamentos:'Equipamentos Emitidos',padroes:'Padrões & Rastreabilidade',clientes:'Clientes & Empresas',procedimentos:'Procedimentos',config:'Configurações'};
+const TITULOS={institucional:'Institucional',dashboard:'Visão Geral',calibracao:'Nova Calibração',equipamentos:'Equipamentos Emitidos',padroes:'Padrões & Rastreabilidade',clientes:'Clientes & Empresas',procedimentos:'Procedimentos',config:'Configurações'};
 const CAMPOS={tipoEquip:'i-tipoEquip',cliente:'i-empresa',equip:'i-nome',tag:'i-tag',fabricante:'i-fab',modelo:'i-modelo',serie:'i-serie',patrimonio:'i-pat',data:'i-data',periodo:'i-periodo',validade:'i-prox',status:'i-status',resp:'i-resp',rec:'i-rec',respcli:'i-respcli',valfmt:'i-valfmt',proc:'i-proc',loc:'i-loc',obs:'i-obs',tp:'e-tp',ti:'e-ti',tf:'e-tf',up:'e-up',ui:'e-ui',uf:'e-uf',pp:'e-pp',pi:'e-pi',pf:'e-pf'};
 const TIPOS_EQUIPAMENTO=['Balança / instrumento de pesagem','Termômetro / indicador de temperatura','Termopar / sensor de temperatura','Termohigrômetro','Manômetro / instrumento de pressão','Balança de pressão / controlador de pressão','Multímetro digital','Osciloscópio','Instrumento dimensional','Pipeta / dispensador','Vidraria volumétrica','Medidor de vazão','Torquímetro / instrumento de torque','Dinamômetro / instrumento de força','Durômetro','Sonômetro / acústica','Vibrômetro','Medidor de pH / condutividade','Outro / específico'];
 const METODO_EQUIP={
@@ -1093,11 +1188,29 @@ function iniciarSelectsAnimados(){
 }
 
 /* ---------- INICIALIZAÇÃO ---------- */
+function renderInstitucional(){
+  const lab=CFG.lab||'Nexus | Metrologia & Calibração',cidade=CFG.labcid||'',end=CFG.labend||'',email=CFG.email||'',tel=CFG.tel||'',cnpj=CFG.labcnpj||'',acr=CFG.labacr||'',logo=logoSrc(true),ano=new Date().getFullYear();
+  const info=[cidade,end,cnpj?`CNPJ ${cnpj}`:'',acr?`Acreditação: ${acr}`:''].filter(Boolean);
+  $('institucional').innerHTML=`<div class="institutional-page">
+    <section class="inst-hero"><div class="inst-hero-copy"><span class="inst-eyebrow">METROLOGIA · ENGENHARIA · CONFIABILIDADE</span><h1>Precisão que sustenta decisões.</h1><p>Uma estrutura integrada para gerir calibrações, rastreabilidade, equipamentos, produtos e serviços com organização técnica e visão operacional.</p><div class="inst-actions"><button class="btn" onclick="switchTab('dashboard')">Acessar o portal <span aria-hidden="true">→</span></button><button class="btn btn-o" onclick="switchTab('procedimentos')">Conhecer procedimentos</button></div></div><div class="inst-brand-panel"><div class="inst-logo"><img src="${logo}" alt="Identidade visual ${esc(lab)}"></div><span>CONTROLE METROLÓGICO</span><div class="inst-brand-line"></div><strong>Rigor técnico. Gestão clara. Resultado confiável.</strong></div><div class="inst-hero-orbit" aria-hidden="true"></div></section>
+    <section class="inst-intro"><div><span class="inst-kicker">QUEM SOMOS</span><h2>Metrologia organizada para operações que exigem confiança.</h2></div><div><p>${esc(lab)} reúne processos de controle metrológico e gestão operacional em um ambiente digital único. A proposta é conectar os registros técnicos às rotinas de atendimento, produção e entrega, mantendo informações acessíveis e estruturadas.</p><p class="inst-muted">A descrição institucional é configurável. Dados de acreditação, escopo e competência devem ser informados somente quando formalmente aplicáveis.</p></div></section>
+    <section class="inst-services"><div class="inst-section-head"><div><span class="inst-kicker">ÁREAS DE ATUAÇÃO</span><h2>Uma jornada integrada, do recebimento à liberação.</h2></div><p>Ferramentas organizadas para acompanhar o ciclo de vida do serviço e seus registros.</p></div><div class="inst-service-grid">
+      <article class="inst-service"><span class="inst-number">01</span><div class="inst-service-icon">⌁</div><h3>Calibração e controle</h3><p>Cadastro de instrumentos, leituras, referências, avaliação de resultados e histórico de calibrações.</p><button onclick="switchTab('calibracao')">Abrir calibração <b>→</b></button></article>
+      <article class="inst-service"><span class="inst-number">02</span><div class="inst-service-icon">◎</div><h3>Padrões e rastreabilidade</h3><p>Gestão de padrões, faixas, certificados de referência, validade e documentação vinculada.</p><button onclick="switchTab('padroes')">Consultar padrões <b>→</b></button></article>
+      <article class="inst-service"><span class="inst-number">03</span><div class="inst-service-icon">▦</div><h3>Produção e serviços</h3><p>Ordens de entrada e serviço, responsáveis, prazos, produtos, peças e etapas de operação.</p><button onclick="switchTab('producao')">Acompanhar produção <b>→</b></button></article>
+      <article class="inst-service"><span class="inst-number">04</span><div class="inst-service-icon">↗</div><h3>Relacionamento e entrega</h3><p>Cadastro de clientes, propostas, manutenção preventiva e acompanhamento dos registros.</p><button onclick="switchTab('clientes')">Abrir cadastros <b>→</b></button></article>
+    </div></section>
+    <section class="inst-method"><div class="inst-method-copy"><span class="inst-kicker">COMPROMISSO OPERACIONAL</span><h2>Informação técnica com contexto e rastreabilidade.</h2><p>O portal foi estruturado para apoiar a organização dos dados, a documentação dos procedimentos e o acompanhamento das atividades. A validade metrológica de cada método depende do procedimento aplicável, do escopo do laboratório, da competência demonstrada e da validação dos modelos de medição.</p><button class="btn btn-o" onclick="switchTab('procedimentos')">Explorar biblioteca técnica</button></div><div class="inst-method-list"><div><b>01</b><span><strong>Registrar</strong><small>Identificação do item, cliente e condições de recebimento.</small></span></div><div><b>02</b><span><strong>Executar</strong><small>Procedimento, padrões, medições e registros ambientais.</small></span></div><div><b>03</b><span><strong>Revisar</strong><small>Conferência de dados, orçamento de incerteza e documentação.</small></span></div><div><b>04</b><span><strong>Entregar</strong><small>Controle de prazo, expedição e histórico operacional.</small></span></div></div></section>
+    <section class="inst-contact"><div><span class="inst-kicker">CONTATO INSTITUCIONAL</span><h2>${esc(lab)}</h2><p>${info.map(esc).join(' · ')||'Configure os dados institucionais na área de Configurações.'}</p></div><div class="inst-contact-actions">${email?`<a href="mailto:${esc(email)}">${esc(email)}</a>`:''}${tel?`<a href="tel:${esc(tel.replace(/[^\d+]/g,''))}">${esc(tel)}</a>`:''}<button class="btn" onclick="switchTab('config')">Editar dados institucionais</button></div></section>
+    <footer class="inst-footer"><span>© ${ano} ${esc(lab)}. Todos os direitos reservados.</span><span>Portal de gestão e controle metrológico · Nexus</span></footer>
+  </div>`;
+}
+
 function initSystem(){
   cfgCarregar();carregar();montar();montarConfig();montarOperacao();montarMenu();aplicarCfg();atualizarSelects();limparForm();iniciarSelectsAnimados();
   window.__ult=CFG.ultimo;CFG.ultimo=Date.now();cfgSalvar();
   const h=new Date().getHours(),n=(CFG.nome||'').split(' ')[0];$('sp-hi').textContent=(h<12?'Bom dia':h<18?'Boa tarde':'Boa noite')+(n?', '+n:'');
-  switchTab('dashboard');botInit();
+  switchTab('institucional');botInit();
   setTimeout(()=>{$('splash').classList.add('out');document.querySelector('aside .logo-slot').innerHTML=`<img src="${logoSrc(true)}" alt="Nexus — Controle Metrológico">`;setTimeout(()=>$('splash').remove(),700)},3300);
 }
 function montar(){
@@ -1130,7 +1243,7 @@ function montar(){
     
     if(/^e-/.test(i))recalcAmb();if(/^cfg-/.test(i)){CFG[i.slice(4)]=e.target.value;cfgSalvar();aplicarCfg()}
     if(/^(f-|p-q|c-q|pc-q|bib-q)/.test(i)){renderEquipamentos();renderPadroes();renderClientes();renderProcs();renderBiblioteca()}});
-  document.addEventListener('change',e=>{const id=e.target.id||'';if(e.target instanceof HTMLSelectElement&&CFG.anim!==false){const visual=e.target.__nxSelectUI?.trigger||e.target;visual.classList.remove('selection-confirm');void visual.offsetWidth;visual.classList.add('selection-confirm');setTimeout(()=>visual.classList.remove('selection-confirm'),520)}if(/^cfg-/.test(id)){const k=id.slice(4),label=e.target.nextElementSibling?.textContent?.trim()||({nome:'Nome completo',cargo:'Cargo / função',reg:'Registro profissional',email:'E-mail',tel:'Telefone',lab:'Razão social do laboratório',labcnpj:'CNPJ do laboratório',labacr:'Acreditação',labend:'Endereço do laboratório',labcid:'Cidade / UF',user:'Nome de usuário',perfil:'Perfil de acesso',regra:'Regra de decisão',valFmt:'Formato da validade'}[k]||k);confirmarAcao('Configurações','atualizadas',{'Campo':label,'Valor':e.target.value||'Em branco'})}if(id==='pd-ft'||id==='pd-fq')renderProd()});
+  document.addEventListener('change',e=>{const id=e.target.id||'';if(e.target instanceof HTMLSelectElement&&CFG.anim!==false){const visual=e.target.__nxSelectUI?.trigger||e.target;visual.classList.remove('selection-confirm');void visual.offsetWidth;visual.classList.add('selection-confirm');setTimeout(()=>visual.classList.remove('selection-confirm'),520)}if(/^cfg-/.test(id)){const k=id.slice(4),label=e.target.nextElementSibling?.textContent?.trim()||({nome:'Nome completo',cargo:'Cargo / função',reg:'Registro profissional',email:'E-mail',tel:'Telefone',lab:'Razão social do laboratório',labcnpj:'CNPJ do laboratório',labacr:'Acreditação',labend:'Endereço do laboratório',labcid:'Cidade / UF',user:'Nome de usuário',perfil:'Perfil de acesso',regra:'Regra de decisão',valFmt:'Formato da validade'}[k]||k);confirmarAcao('Configurações','atualizadas',{'Campo':label,'Valor':e.target.value||'Em branco'})}if(id==='pd-ft'||id==='pd-fq'||id==='pd-tipo'||id==='pd-de')renderProd()});
   $('c-cep').addEventListener('blur',buscarCEP);
 }
 function atualizarSelects(){selOp();
@@ -1142,6 +1255,7 @@ function switchTab(id,back){if(!back&&CUR&&CUR!==id){HIST.push(CUR);if(HIST.leng
   document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
   document.querySelectorAll('.menu a').forEach(l=>l.classList.remove('active'));
   $(id).classList.add('active');$('m-'+id)?.classList.add('active');$('crumb').innerText=TITULOS[id]||'';
+  if(id==='institucional')renderInstitucional();
   if(id==='dashboard'){renderDashboard();renderBoas()}
   if(id==='orcamentos'){vista('oc','lista');renderOrc()}
   if(id==='ordens'){vista('os','lista');renderOS()}
@@ -1163,10 +1277,11 @@ function filtrarStatus(s){limparFiltros(true);set('f-status',s);switchTab('equip
 
 /* ---------- EQUIPAMENTOS EMITIDOS ---------- */
 const SEL=new Set();let LISTA=[];
+const certificadosOrdenados=()=>[...certificadosBD].sort((a,b)=>String(b.emissao||b.data||'').localeCompare(String(a.emissao||a.data||''))||String(b.num||'').localeCompare(String(a.num||'')));
 function limparFiltros(mudo){set('f-busca','');set('f-status','Todos');set('f-de','');set('f-ate','');set('f-val','Todos');if(!mudo)renderEquipamentos()}
 function renderEquipamentos(){
   const q=norm(val('f-busca')),st=val('f-status'),de=val('f-de'),ate=val('f-ate'),v=val('f-val'),h=hoje(),lim=somaDias(h,30);
-  const lista=certificadosBD.filter(c=>{
+  const lista=certificadosOrdenados().filter(c=>{
     if(q&&!norm([c.tag,c.equip,cliNome(c.cliente),c.serie,c.modelo,c.fabricante,c.num].join(' ')).includes(q))return false;
     if(st&&st!=='Todos'&&c.status!==st)return false;
     if(de&&c.data<de)return false;if(ate&&c.data>ate)return false;
@@ -1320,12 +1435,20 @@ const SQ3=Math.sqrt(3),MASS=['kg','g','mg','µg','t','lb','oz','ct','gr'],VOLU={
 const MODOS=['Valor (na unidade)','% do Fundo de Escala','% da leitura','OIML R76 - aprovação','OIML R76 - em serviço'];
 const REGRAS=['Aceitação simples','Aceitação protegida (w = U)','Rejeição protegida (w = U)'];
 const REFS=['Ref do instrumento','Ref do padrão','Ref nominal'];
-const FK=['nome','area','un','min','max','div','res','tipo','interp','sentido','tol','modo','classe','ever','dreal','portaria','ordem','metodo','gama','vmodo','mrec','rwmodo','tagua','rw','ra0','ra','rm','pvol','pgama','pmv','pmc','refModo','erroView'];
+const FK=['nome','area','un','min','max','div','res','tipo','interp','sentido','tol','modo','classe','ever','dreal','portaria','ordem','metodo','gama','vmodo','mrec','rwmodo','tagua','rw','ra0','ra','rm','balRes','urw','ura','urm','ugama','upvol','upgama','pvol','pgama','pmv','pmc','refModo','erroView'];
 const TT=[[1,13.97],[2,4.53],[3,3.31],[4,2.87],[5,2.65],[6,2.52],[7,2.43],[8,2.37],[9,2.32],[10,2.28],[11,2.25],[12,2.23],[13,2.21],[14,2.20],[15,2.18],[16,2.17],[17,2.16],[18,2.15],[19,2.14],[20,2.13],[25,2.11],[30,2.09],[35,2.07],[40,2.06],[45,2.06],[50,2.05],[100,2.025]];
 const avg=a=>a.reduce((s,v)=>s+v,0)/a.length;
-const num=x=>parseFloat(String(x??'').replace(',','.'));
-const decOf=t=>{t=String(t).replace(',','.').trim();const i=t.indexOf('.');return i<0?0:t.length-i-1};
-const fx=(x,d)=>isFinite(x)?x.toFixed(d):'—';
+const num=x=>{
+  if(x===null||x===undefined||String(x).trim()==='')return NaN;
+  let t=String(x).trim().replace(/\s/g,'').replace(/[R$€£]/g,'');
+  if(t.includes(',')&&t.includes('.')){
+    if(t.lastIndexOf(',')>t.lastIndexOf('.'))t=t.replace(/\./g,'').replace(',','.');
+    else t=t.replace(/,/g,'');
+  }else if(t.includes(','))t=t.replace(',','.');
+  const n=Number(t);return Number.isFinite(n)?n:NaN;
+};
+const decOf=t=>{const x=String(t??'').trim();const i=Math.max(x.lastIndexOf('.'),x.lastIndexOf(','));return i<0?0:(x.length-i-1)};
+const fx=(x,d)=>x!==null&&x!==undefined&&x!==''&&Number.isFinite(Number(x))?Number(x).toFixed(d):'—';
 const sg=(x,d)=>(x>0?'+':'')+fx(x,d);
 const unOpts=(u,a)=>Object.entries(UNIDADES).map(([ar,l])=>`<optgroup label="${esc(ar)}">${l.map(x=>`<option value="${esc(x)}" data-a="${esc(ar)}" ${x===u&&ar===a?'selected':''}>${esc(x)}</option>`).join('')}</optgroup>`).join('');
 // conversão de unidades (padrão x equipamento)
@@ -1344,18 +1467,23 @@ function padCorr(f,v,area=f.area,un=f.un){
   const selecionados=padSel(f),membros=[],avisos=[];
   for(const {p,i} of selecionados){
     const faixas=(p.faixas||[]),selecionada=i!=null?faixas[i]:null,alvo=selecionada?(areaCanon(selecionada.area)===areaCanon(area)?selecionada:null):faixas.find(q=>areaCanon(q.area)===areaCanon(area));
-    if(!alvo)continue;
+    if(!alvo){avisos.push(`O padrão ${p.cod||p.nome} não possui faixa selecionada compatível com ${area}. Confira a grandeza e a faixa do padrão.`);continue}
     const pf=alvo,pu=pf.un||un,vp=convVal(v,un,pu);
     if(vp==null||Number.isNaN(vp)||!Number.isFinite(vp)){avisos.push(`Unidades incompatíveis no padrão ${p.cod||p.nome}: ${pu} e ${un}.`);continue}
     if(!(vp>=num(pf.min)&&vp<=num(pf.max))){avisos.push(`A referência ${fx(v,4)} ${un} está fora da faixa do padrão ${p.cod||p.nome} (${pf.min} a ${pf.max} ${pu}).`);continue}
-    const P=pontosDe(pf).map(q=>{const r=num(q.ref),pc=(q.modo||'').startsWith('Perc'),g=x=>{const n=num(x)||0;return pc?Math.abs(r)*n/100:n};return{r,e:g(q.erro),u:g(q.inc),k:num(q.k)||2,v:(q.veff===''||q.veff==null||q.veff==='inf')?Infinity:num(q.veff)}}).filter(q=>!Number.isNaN(q.r)).sort((a,b)=>a.r-b.r);
+    const P=pontosDe(pf).map(q=>{const r=num(q.ref),pc=(q.modo||'').startsWith('Perc'),g=x=>{const n=num(x)||0;return pc?Math.abs(r)*n/100:n},kv=num(q.k),vv=(q.veff===''||q.veff==null||String(q.veff).toLowerCase()==='inf')?Infinity:num(q.veff);return{r,e:g(q.erro),u:Math.abs(g(q.inc)),k:Number.isFinite(kv)&&kv>0?kv:2,v:Number.isFinite(vv)&&vv>0?vv:Infinity}}).filter(q=>Number.isFinite(q.r)).sort((a,b)=>a.r-b.r);
     let e=0,U=0,k=2,veff=Infinity;
     if(!P.length){avisos.push(`O padrão ${p.cod||p.nome} não contém pontos de correção e incerteza para interpolação.`);continue}
     {
       const lo=[...P].reverse().find(q=>q.r<=vp),hi=P.find(q=>q.r>=vp);
       if(!lo||!hi){avisos.push(`Referência ${fx(vp,4)} ${pu} fora dos pontos certificados do padrão ${p.cod||p.nome}; extrapolação não realizada.`);continue}
       if(lo===hi){const q=lo;e=q.e;U=q.u;k=q.k;veff=q.v}
-      else{const t=(vp-lo.r)/(hi.r-lo.r),q=lo.u>=hi.u?lo:hi;e=lo.e+t*(hi.e-lo.e);U=q.u;k=q.k;veff=Math.min(lo.v,hi.v)}
+      else{
+        const t=(vp-lo.r)/(hi.r-lo.r),uLo=lo.u/lo.k,uHi=hi.u/hi.k;
+        // Entre pontos certificados, adota-se o maior u padrão dos extremos, não o maior U expandido.
+        // Isso evita subestimar a incerteza quando os pontos têm fatores k diferentes.
+        e=lo.e+t*(hi.e-lo.e);veff=Math.min(lo.v,hi.v);k=kFor(veff);U=Math.max(uLo,uHi)*k;
+      }
     }
     const fator=convDelta(1,pu,un),erro=convDelta(e,pu,un),inc=convDelta(U,pu,un),res=convDelta(num(pf.res)||0,pu,un);
     if([fator,erro,inc,res].some(x=>Number.isNaN(x))){avisos.push(`Não foi possível converter a faixa do padrão ${p.cod||p.nome} para ${un}.`);continue}
@@ -1370,24 +1498,105 @@ function padCorr(f,v,area=f.area,un=f.un){
 }
 const AUN={Temperatura:'°C',Umidade:'% RH',Pressão:'hPa'};
 function corrigirAmb(area,pid,x){const v=num(x),r=isNaN(v)?null:padCorr({area,un:AUN[area],padroes:[pid]},v);return r?{v:(v-r.e).toFixed(1),u:String(+r.U.toFixed(3))}:null}
-const ambDe=o=>{const m=(a,b,d)=>{const x=[num(o[a]),num(o[b])].filter(v=>!isNaN(v));return x.length?avg(x):d};return{t:m('ti','tf',20),p:m('pi','pf',1013.25),h:m('ui','uf',50)}};
-const ambForm=()=>ambDe({ti:val('e-ti'),tf:val('e-tf'),pi:val('e-pi'),pf:val('e-pf'),ui:val('e-ui'),uf:val('e-uf')});
+const ambDe=o=>{
+  const specs=[
+    {key:'T',area:'Temperatura',un:'°C',a:'ti',b:'tf',pid:'tp',fallback:20,out:'t',u:'uT'},
+    {key:'H',area:'Umidade',un:'% RH',a:'ui',b:'uf',pid:'up',fallback:50,out:'h',u:'uh'},
+    {key:'P',area:'Pressão',un:'hPa',a:'pi',b:'pf',pid:'pp',fallback:1013.25,out:'p',u:'uP'}
+  ];
+  const out={t:20,p:1013.25,h:50,uT:0,uP:0,uh:0,vT:Infinity,vP:Infinity,vH:Infinity,hasT:false,hasP:false,hasH:false};
+  for(const q of specs){
+    const raw=[num(o[q.a]),num(o[q.b])].filter(Number.isFinite),pid=String(o[q.pid]||'');
+    const corr=raw.map(v=>{
+      if(!pid)return{v,u:0,veff:Infinity,ok:false};
+      const c=padCorr({area:q.area,un:q.un,padroes:[pid]},v,q.area,q.un);
+      return c&&c.membros?.length?{v:v-c.e,u:(c.U||0)/(c.k||2),veff:c.veff,ok:!(c.avisos||[]).length}:{v,u:0,veff:Infinity,ok:false};
+    });
+    out[q.out]=corr.length?avg(corr.map(x=>x.v)):q.fallback;
+    out[q.u]=corr.length?Math.max(...corr.map(x=>x.u)):0;
+    out['v'+q.key]=corr.length?Math.min(...corr.map(x=>x.veff)):Infinity;
+    out['has'+q.key]=raw.length===2&&corr.length===2&&corr.every(x=>x.ok);
+    out[q.pid]=pid;
+  }
+  return out;
+};
+const ambForm=()=>ambDe({tp:val('e-tp'),ti:val('e-ti'),tf:val('e-tf'),up:val('e-up'),ui:val('e-ui'),uf:val('e-uf'),pp:val('e-pp'),pi:val('e-pi'),pf:val('e-pf')});
 // densidade da água (Tanaka, g/cm³) e fator Z (ISO 4787 / 8655-6)
 const rwTanaka=t=>999.97495*(1-((t-3.983035)**2*(t+301.797))/(522528.9*(t+69.34881)))/1000;
 function rwDe(f,a){
-  const t=num(f.tagua),tc=isNaN(t)?a.t:(()=>{const c=padCorr({...f,area:'Temperatura',un:'°C'},t);return c?t-c.e:t})();
-  const raAmb=(0.34848*a.p-0.009*a.h*Math.exp(0.061*a.t))/(273.15+a.t)/1000,ra=f.ra0?0:(String(f.ra||'')!==''?num(f.ra)/1000:raAmb),rm=(num(f.rm)||8000)/1000,m=f.rwmodo||'';let rw=rwTanaka(tc);
-  if(m.startsWith('Informar')&&num(f.rw)>0)rw=num(f.rw);
-  else if(m.startsWith('Calcular com')){const mv=num(f.pmv),mc=num(f.pmc),V=num(f.pvol);if(mc>mv&&V>0)rw=(mc-mv)*(1-ra/rm)/(V*(1+(num(f.pgama)||0)*1e-6*(tc-20)))+ra}
-  return{rw,ra,rm,tc}}
-const zFator=(f,a)=>{const{rw,ra,rm,tc}=rwDe(f,a);return(1/(rw-ra))*(1-ra/rm)*(1-(num(f.gama)||0)*1e-6*(tc-20))};
+  const t=num(f.tagua),pc=!isNaN(t)&&a.tp?padCorr({area:'Temperatura',un:'°C',padroes:[a.tp]},t,'Temperatura','°C'):null;
+  const tc=Number.isFinite(t)?(pc&&pc.membros?.length?t-pc.e:t):NaN,uTc=pc&&pc.membros?.length?(pc.U||0)/(pc.k||2):0;
+  const raAmb=(0.34848*a.p-0.009*a.h*Math.exp(0.061*a.t))/(273.15+a.t)/1000;
+  const ra=f.ra0?0:(String(f.ra||'')!==''?num(f.ra)/1000:raAmb),rmRaw=num(f.rm),rm=Number.isFinite(rmRaw)&&rmRaw>0?rmRaw/1000:NaN,m=f.rwmodo||'';let rw=rwTanaka(tc),mvC=null,mcC=null,uPmv=0,uPmc=0;
+  if(f.__rwOverride!==undefined)rw=Number(f.__rwOverride);
+  else if(m.startsWith('Informar'))rw=Number.isFinite(num(f.rw))&&num(f.rw)>0?num(f.rw):NaN;
+  else if(m.startsWith('Calcular com')){
+    const mv0=num(f.pmv),mc0=num(f.pmc),V=num(f.pvol),massCfg={...f,area:'Massa/Volume',un:'g'};
+    mvC=Number.isFinite(mv0)?padCorr(massCfg,mv0):null;mcC=Number.isFinite(mc0)?padCorr(massCfg,mc0):null;
+    const mv=Number.isFinite(mv0)?mv0-(mvC?.e||0):NaN,mc=Number.isFinite(mc0)?mc0-(mcC?.e||0):NaN;
+    uPmv=mvC?.membros?.length&&mvC.U>0?mvC.U/(mvC.k||2):0;uPmc=mcC?.membros?.length&&mcC.U>0?mcC.U/(mcC.k||2):0;
+    const buoyancy=ra===0?1:(Number.isFinite(rm)?1-ra/rm:NaN),expansion=1+(num(f.pgama)||0)*1e-6*(tc-20);
+    rw=mc>mv&&V>0&&Number.isFinite(buoyancy)&&expansion>0?(mc-mv)*buoyancy/(V*expansion)+ra:NaN;
+  }
+  if(!Number.isFinite(rw)||!(rw>0))rw=NaN;
+  return{rw,ra,rm,tc,uTc,pc,raAmb,mvC,mcC,uPmv,uPmc};
+}
+function sensibilidade(fn,x){
+  if(!Number.isFinite(x))return 0;
+  const h=Math.max(Math.abs(x)*1e-5,1e-6),a=fn(x+h),b=fn(x-h);
+  return Number.isFinite(a)&&Number.isFinite(b)?Math.abs((a-b)/(2*h)):0;
+}
+function componentesGravimetricos(f,a,Z,resultado){
+  const out=[],avisos=[],push=(nome,dist,u,veff=Infinity)=>{if(Number.isFinite(u)&&u>0)out.push([nome,dist,Math.abs(resultado/Z)*u,veff])};
+  const zAt=(key,x)=>zFator(f,{...a,[key]:x});
+  const w=rwDe(f,a);
+  if(!(Number.isFinite(w.rw)&&w.rw>0))avisos.push('Não foi possível determinar Rw com o método selecionado. Confira a densidade manual ou os dados do picnômetro; não será usado um valor substituto.');
+  // O mesmo padrão de temperatura pode alimentar a correção do ambiente e da água.
+  // Somamos os efeitos absolutos como limite conservador, sem assumir covariância nula.
+  let uTemp=0;const grausTemp=[];
+  if(a.uT>0){uTemp+=sensibilidade(x=>zAt('t',x),a.t)*a.uT;grausTemp.push(a.vT)}
+  if(w.uTc>0){uTemp+=sensibilidade(x=>zFator({...f,tagua:String(x)},a),num(f.tagua))*w.uTc;grausTemp.push(w.pc?.veff??Infinity)}
+  if(uTemp>0)push('Padrão de temperatura (ambiente e água)','Normal; soma conservadora de efeitos compartilhados',uTemp,Math.min(Infinity,...grausTemp.filter(v=>Number.isFinite(v)&&v>0)));
+  if(a.uP>0)push('Pressão ambiente (padrão)','Normal',sensibilidade(x=>zAt('p',x),a.p)*a.uP,a.vP);
+  if(a.uh>0)push('Umidade ambiente (padrão)','Normal',sensibilidade(x=>zAt('h',x),a.h)*a.uh,a.vH);
+  const uRw=num(f.urw);
+  if(f.rwmodo?.startsWith('Informar')&&!(num(f.rw)>0))avisos.push('Informe um valor positivo para Rw manual (g/cm³).');
+  if(f.rwmodo?.startsWith('Informar')&&!(uRw>0))avisos.push('Informe a incerteza padrão u(Rw) para a densidade manual.');
+  if(uRw>0&&Number.isFinite(w.rw))push('Densidade da água (Rw)','Normal',sensibilidade(x=>zFator({...f,__rwOverride:x},a),w.rw)*uRw,Infinity);
+  const uPicV=num(f.upvol);if(f.rwmodo?.startsWith('Calcular com')&&uPicV>0)push('Volume certificado do picnômetro','Normal',sensibilidade(x=>zFator({...f,pvol:String(x)},a),num(f.pvol))*uPicV,Infinity);
+  const uPG=num(f.upgama);if(f.rwmodo?.startsWith('Calcular com')&&uPG>0)push('Coeficiente de expansão do picnômetro','Normal',sensibilidade(x=>zFator({...f,pgama:String(x)},a),num(f.pgama)||0)*uPG,Infinity);
+  const bd=num(f.balRes);if(f.rwmodo?.startsWith('Calcular com')&&bd>0){const uM=bd/(2*Math.sqrt(3));push('Resolução da pesagem da massa cheia do picnômetro','Retangular (d/2√3)',sensibilidade(x=>zFator({...f,pmc:String(x)},a),num(f.pmc))*uM,Infinity);push('Resolução da pesagem da massa vazia do picnômetro','Retangular (d/2√3)',sensibilidade(x=>zFator({...f,pmv:String(x)},a),num(f.pmv))*uM,Infinity)}
+  const uRa=num(f.ura);if(uRa>0)push('Densidade do ar (Ra)','Normal',sensibilidade(x=>zFator({...f,ra:String(x),ra0:false},a),w.ra*1000)*uRa,Infinity);
+  const uRm=num(f.urm);if(uRm>0)push('Densidade dos pesos (Rm)','Normal',sensibilidade(x=>zFator({...f,rm:String(x)},a),w.rm*1000)*uRm,Infinity);
+  const uGamma=num(f.ugama);if(uGamma>0)push('Coeficiente de expansão do recipiente','Normal',sensibilidade(x=>zFator({...f,gama:String(x)},a),num(f.gama)||0)*uGamma,Infinity);
+  if(f.rwmodo?.startsWith('Calcular com')){
+    if(!(num(f.pvol)>0))avisos.push('Informe o volume certificado positivo do picnômetro.');
+    if(!(num(f.upvol)>0))avisos.push('Informe a incerteza padrão do volume certificado do picnômetro.');
+    if(!Number.isFinite(num(f.pmv))||!Number.isFinite(num(f.pmc))||!(num(f.pmc)>num(f.pmv)))avisos.push('Informe as massas válidas do picnômetro: massa cheia maior que a massa vazia.');
+    if(!Number.isFinite(num(f.pgama)))avisos.push('Informe o coeficiente de expansão do picnômetro; use 0 somente quando justificado pelo procedimento.');
+    if((num(f.pgama)||0)!==0&&!(num(f.upgama)>0))avisos.push('Informe u(γ) do picnômetro quando o coeficiente de expansão não for zero.');
+  }
+  if(!f.ra0&&String(f.ra||'')!==''&&!(uRa>0))avisos.push('Informe a incerteza padrão da densidade do ar (u(Ra)) quando Ra for manual.');
+  if(!f.ra0&&!(num(f.rm)>0))avisos.push('Informe Rm: densidade dos pesos de referência (kg/m³); não será presumido um valor padrão.');
+  if(!f.ra0&&num(f.rm)>0&&!(uRm>0))avisos.push('Informe u(Rm), a incerteza padrão da densidade dos pesos, quando houver correção do empuxo do ar.');
+  if(f.vmodo==='Valor recipiente'&&num(f.mrec)>0&&!Number.isFinite(num(f.gama)))avisos.push('Informe o coeficiente de expansão do recipiente; use 0 somente quando justificado pelo procedimento.');
+  if(f.vmodo==='Valor recipiente'&&num(f.mrec)>0&&(num(f.gama)||0)!==0&&!(uGamma>0))avisos.push('Informe u(γ) do recipiente quando o coeficiente de expansão não for zero.');
+  if(!f.ra0&&String(f.ra||'')===''&&!(a.hasT&&a.hasP&&a.hasH))avisos.push('Para calcular Ra pelo ambiente, informe leituras inicial/final e padrões válidos de temperatura, pressão e umidade.');
+  if(!f.ra0&&String(f.ra||'')===''&&!(uRa>0)){
+    // The uncertainty is propagated from the environmental standards above; no extra Ra term is needed.
+  }
+  if(!(w.pc?.membros?.length&&w.pc.U>0&&!(w.pc.avisos||[]).length))avisos.push('Selecione um padrão de temperatura válido, com incerteza certificada, que cubra a temperatura da água indicada.');
+  return{componentes:out,avisos};
+}
+
+const zFator=(f,a)=>{const{rw,ra,rm,tc}=rwDe(f,a),empuxo=ra===0?1:(Number.isFinite(rm)&&rm>0?1-ra/rm:NaN);return(1/(rw-ra))*empuxo*(1-(num(f.gama)||0)*1e-6*(tc-20))};
 function tolDe(f,p){
   const m=norm(f.modo||''),t=Math.abs(num(String(f.tol).replace(/[^\d.,]/g,'')))||0,x=Math.abs(p.Xpad);
   if(m.startsWith('oiml')){const e=num(f.ever)||num(f.res)||num(f.div),n=e?x/e:0,T={I:[5e4,2e5,Infinity],II:[5e3,2e4,1e5],III:[500,2e3,1e4],IIII:[50,200,1e3]}[f.classe]||[500,2e3,1e4],i=T.findIndex(v=>n<=v);if(!e||i<0)return NaN;return e*[.5,1,1.5][i]*(m.includes('servico')?2:1)}
   if(m.includes('fundo'))return t*Math.abs(num(f.max)-num(f.min))/100;
   if(m.includes('leitura'))return t*x/100;
   return t}
-function decidir(r,E,U,T){if(isNaN(T))return'—';const a=Math.abs(E);
+function decidir(r,E,U,T){if(!Number.isFinite(T)||!Number.isFinite(U))return'Não conclusivo';const a=Math.abs(E);
   if((r||'').startsWith('Aceitação prot'))return a<=T-U?'Aceito':a>T?'Rejeitado':'Não conclusivo';
   if((r||'').startsWith('Rejeição'))return a<=T?'Aceito':a>T+U?'Rejeitado':'Não conclusivo';
   return a<=T?'Aceito':'Rejeitado'}
@@ -1396,17 +1605,42 @@ function calcPonto(f,m,amb,exc=[]){
   const dr=f.area==='Pressão'&&(f.sentido||'').startsWith('Avan'),avisos=[],C=[];
   let L=(m.ls||[]).map((v,i)=>({v:num(v),d:dr?(i%2?'d':'u'):'-',t:String(v).trim()})).filter(x=>!isNaN(x.v));if(!L.length)return null;
   const dd=Math.max(0,...L.map(x=>decOf(x.t))),grav=(f.metodo||'').startsWith('Grav');
-  const ana=f.tipo==='Analógico',fr={'1/2':.5,'1/5':.2,'1/10':.1}[(f.interp||'').split(' ')[0]]||.2,r0=num(f.res)||num(f.div)||0,rU=ana?(num(f.div)||r0)*fr:r0;
-  let n,mean,G,s,nu,ind,Xpad,pad=null;
+  const ana=f.tipo==='Analógico',fr={'1/2':.5,'1/5':.2,'1/10':.1}[(f.interp||'').split(' ')[0]]||.2,r0=grav?0:(num(f.res)||num(f.div)||0),rU=grav?0:(ana?(num(f.div)||r0)*fr:r0);
+  let n,mean,G,s,nu,ind,Xpad,pad=null,gravPesagensCobertas=!grav;
   const est=()=>{n=L.length;mean=avg(L.map(x=>x.v));G={};L.forEach(x=>(G[x.d]=G[x.d]||[]).push(x.v));let ss=0;nu=0;Object.values(G).forEach(g=>{if(g.length>1){const a=avg(g);ss+=g.reduce((q,v)=>q+(v-a)**2,0);nu+=g.length-1}});s=nu?Math.sqrt(ss/nu):0};
   if(grav){
     const Z=zFator(f,amb),k=VOLU[f.un]??1,mrec=f.vmodo==='Valor recipiente'?(num(f.mrec)||0):0;
-    const bal=padCorr({...f,area:'Massa/Volume',un:'g'},avg(L.map(x=>x.v))-mrec),eb=bal?bal.e:0;
-    L=L.map(x=>({...x,v:(x.v-mrec-eb)*Z*k}));est();ind=ref;Xpad=mean;pad=bal;
-    if(!bal)avisos.push('Selecione o padrão da balança (massa) para corrigir as pesagens e incluir a incerteza da balança.');
-    if(bal&&bal.U>0)C.push([`Padrões de massa: incerteza combinada (${bal.cod})`,'Normal (RSS de Uᵢ/kᵢ)',bal.U/bal.k*Z*k,bal.veff]);
-    if(bal)bal.membros.filter(m=>m.res>0).forEach(m=>C.push([`Resolução do padrão de massa ${m.cod}`,'Retangular (res/2√3)',m.res/(2*SQ3)*Z*k,Infinity]));
-    if(bal?.avisos?.length)avisos.push(...bal.avisos);
+    const massCfg={...f,area:'Massa/Volume',un:'g'};
+    const corrGross=L.map(x=>padCorr(massCfg,x.v));
+    const corrTare=mrec>0?padCorr(massCfg,mrec):null;
+    const valido=c=>!!(c&&c.membros?.length&&c.U>0&&!(c.avisos||[]).length);
+    gravPesagensCobertas=corrGross.length>0&&corrGross.every(valido)&&(mrec<=0||valido(corrTare));
+    const errGross=corrGross.map(c=>c?.e||0),errTare=corrTare?.e||0;
+    const avisosPadrao=[...corrGross.flatMap(c=>c?.avisos||[]) ,...(corrTare?.avisos||[])];
+    L=L.map((x,i)=>({...x,v:(x.v-mrec-errGross[i]+errTare)*Z*k}));
+    est();ind=ref;Xpad=mean;
+    if(!gravPesagensCobertas)avisos.push('Não foi possível corrigir todas as pesagens individuais: selecione padrão de massa com pontos e incerteza que cubram cada massa bruta e, quando aplicável, a tara.');
+    if(avisosPadrao.length)avisos.push(...avisosPadrao);
+    const correntes=[...corrGross,...(mrec>0&&corrTare?[corrTare]:[])];
+    const uGross=corrGross.length?Math.max(...corrGross.map(c=>valido(c)?c.U/c.k:0)):0;
+    const uTare=mrec>0&&valido(corrTare)?corrTare.U/corrTare.k:0;
+    // Incertezas comuns de calibração não são divididas por √N; a soma linear
+    // entre pesagem bruta e tara é uma hipótese conservadora sem covariância conhecida.
+    const uBal=uGross+uTare;
+    const membros=[...new Map(correntes.flatMap(c=>c?.membros||[]).map(m=>[m.cod,m])).values()];
+    const veffM=Math.min(Infinity,...correntes.flatMap(c=>c?.membros||[]).map(m=>m.veff).filter(v=>Number.isFinite(v)&&v>0));
+    const kM=kFor(veffM);
+    pad={cod:membros.map(m=>m.cod).join(' + '),e:avg(errGross)-(errTare||0),U:uBal>0?uBal*kM:0,k:kM,veff:veffM,membros,avisos:avisosPadrao};
+    let uMassModel=uBal*Z*k;
+    if(f.rwmodo?.startsWith('Calcular com')){
+      const wMass=rwDe(f,amb),massFactor=Z!==0?Math.abs(mean/Z):0;
+      if(wMass.uPmv>0)uMassModel+=massFactor*sensibilidade(x=>zFator({...f,pmv:String(x)},amb),num(f.pmv))*wMass.uPmv;
+      if(wMass.uPmc>0)uMassModel+=massFactor*sensibilidade(x=>zFator({...f,pmc:String(x)},amb),num(f.pmc))*wMass.uPmc;
+      if(!(wMass.mvC?.membros?.length&&wMass.mvC.U>0&&!(wMass.mvC.avisos||[]).length))avisos.push('A massa vazia do picnômetro não está coberta por padrão de massa válido com incerteza.');
+      if(!(wMass.mcC?.membros?.length&&wMass.mcC.U>0&&!(wMass.mcC.avisos||[]).length))avisos.push('A massa cheia do picnômetro não está coberta por padrão de massa válido com incerteza.');
+    }
+    if(uMassModel>0)C.push([`Padrões de massa: pesagens e picnômetro (${pad.cod||'padrão selecionado'})`,'Normal; soma conservadora para usos da mesma balança',uMassModel,veffM]);
+    const rb=num(f.balRes);if(rb>0){const nw=f.vmodo==='Valor recipiente'?2:1;C.push(['Resolução da balança utilizada na pesagem','Retangular (√n·d/2√3)',Math.sqrt(nw)*rb/(2*SQ3)*Z*k,Infinity])}
   }else{
     est();const rm=f.refModo||REFS[0],stdLe=rm===REFS[0],stdUso=rm!==REFS[2];
     ind=stdLe?ref:mean;const base=stdLe?mean:ref;pad=padCorr(f,base);
@@ -1421,8 +1655,46 @@ function calcPonto(f,m,amb,exc=[]){
   if(rU>0)C.push(['Resolução do instrumento'+(ana?' (interpolação)':''),'Retangular (res/2√3)',rU/(2*SQ3),Infinity]);
   let h=0;if(G['u']&&G['d']){h=Math.abs(avg(G['u'])-avg(G['d']));if(h>0)C.push(['Histerese (avanço e recuo)','Retangular (h/2√3)',h/(2*SQ3),Infinity])}
   let ue=0;exc.forEach(e=>{const r=num(e.ref);if(r>0)ue=Math.max(ue,e.max/(2*SQ3)*Math.abs(Xpad)/r)});if(ue>0)C.push(['Excentricidade','Retangular (Δmáx/2√3 · m/mₑ)',ue,Infinity]);
-  const uc=Math.sqrt(C.reduce((a,c)=>a+c[2]**2,0)),den=C.reduce((a,c)=>a+(isFinite(c[3])?c[2]**4/c[3]:0),0),veff=den>0?uc**4/den:Infinity,k=kFor(veff),{v:U,d}=arr2(k*uc),T=tolDe(f,{Xpad});
-  return{ref,refTxt:String(m.r).trim(),L,lsTxt:grav?L.map(x=>x.v.toFixed(d)):L.map(x=>x.t),n,mean,s,nu,ind,Xpad,E,h,uc,veff,k,U,d,dd:grav?d:dd,gv:grav,C,T,dec:decidir(CFG.regra,E,U,T),avisos,pad};
+  const bAvisos=[];
+  (f.bcomp||[]).forEach((b,i)=>{
+    const value=num(b.value),kRaw=String(b.k??'').trim(),kVal=num(b.k),bk=Number.isFinite(kVal)&&kVal>0?kVal:2,dfRaw=String(b.veff??'').trim().toLowerCase(),df=(dfRaw===''||dfRaw==='inf'||dfRaw==='infinito')?Infinity:num(b.veff);
+    if(!b.name||!(value>0)){if(b.name||String(b.value||'').trim())bAvisos.push(`Componente tipo B ${i+1}: informe nome e valor positivo.`);return}
+    if(dfRaw!==''&&dfRaw!=='inf'&&dfRaw!=='infinito'&&(!Number.isFinite(df)||df<=0)){bAvisos.push(`Componente tipo B ${i+1}: graus de liberdade devem ser positivos ou "inf".`);return}
+    if(b.dist==='normal'&&kRaw!==''&&(!Number.isFinite(kVal)||kVal<=0)){bAvisos.push(`Componente tipo B ${i+1}: fator k deve ser positivo.`);return}
+    let u=value,dist='Padrão (u)';
+    if(b.dist==='retangular'){u=value/Math.sqrt(3);dist='Retangular (±a/√3)'}
+    else if(b.dist==='triangular'){u=value/Math.sqrt(6);dist='Triangular (±a/√6)'}
+    else if(b.dist==='u'){u=value/Math.sqrt(2);dist='Forma de U (±a/√2)'}
+    else if(b.dist==='normal'){u=value/bk;dist=`Normal (U/k; k=${bk})`}
+    if(Number.isFinite(u)&&u>0)C.push([b.name,dist,u,Number.isFinite(df)&&df>0?df:Infinity]);
+  });
+  avisos.push(...bAvisos);
+  let gravPend=[];
+  if(grav){
+    const ambGrav=componentesGravimetricos(f,amb,zFator(f,amb),mean);
+    C.push(...ambGrav.componentes);gravPend=ambGrav.avisos;
+    if(!(num(f.balRes)>0))gravPend.push('Informe a resolução da balança de pesagem (campo específico do método gravimétrico).');
+    if(!(num(f.tagua)>0)&&!Number.isFinite(num(f.tagua)))gravPend.push('Informe a temperatura da água indicada.');
+    if(f.rwmodo?.startsWith('Calcular com')){
+      if(!(num(f.upvol)>0))gravPend.push('Informe u(V) do picnômetro certificado.');
+      const wMass=rwDe(f,amb);
+      if(!(wMass.mvC?.membros?.length&&wMass.mvC.U>0&&!(wMass.mvC.avisos||[]).length))gravPend.push('Cubra a massa vazia do picnômetro com padrão de massa válido e incerteza certificada.');
+      if(!(wMass.mcC?.membros?.length&&wMass.mcC.U>0&&!(wMass.mcC.avisos||[]).length))gravPend.push('Cubra a massa cheia do picnômetro com padrão de massa válido e incerteza certificada.');
+    }
+    avisos.push(...gravPend);
+  }
+  const selectedPatterns=padSel(f),patternOk=!!(pad?.membros?.length&&pad.U>0&&!(pad.avisos||[]).length);
+  const resolutionOk=grav?num(f.balRes)>0:rU>0;
+  const typeAOk=nu>0;
+  const modelOk=!grav||(gravPend.length===0&&gravPesagensCobertas);
+  const complete=patternOk&&resolutionOk&&typeAOk&&modelOk&&!(bAvisos.length);
+  const pending=[];
+  if(!patternOk)pending.push('padrão válido com correção e incerteza para a referência');
+  if(!resolutionOk)pending.push(grav?'resolução da balança':'resolução do instrumento');
+  if(!typeAOk)pending.push('ao menos duas leituras para estimar repetitividade (Tipo A)');
+  if(grav){pending.push(...gravPend);if(!gravPesagensCobertas)pending.push('cobertura certificada de todas as pesagens individuais');}
+  const uc=Math.sqrt(C.reduce((a,c)=>a+c[2]**2,0)),den=C.reduce((a,c)=>a+(isFinite(c[3])&&c[3]>0?c[2]**4/c[3]:0),0),veff=den>0?uc**4/den:Infinity,k=kFor(veff),rounded=arr2(k*uc),U=complete&&uc>0?rounded.v:null,d=rounded.d,T=tolDe(f,{Xpad});
+  return{ref,refTxt:String(m.r).trim(),L,lsTxt:grav?L.map(x=>x.v.toFixed(d)):L.map(x=>x.t),n,mean,s,nu,ind,Xpad,E,h,uc,veff,k,U,d,dd:grav?d:dd,gv:grav,C,T,complete,pending,dec:complete?decidir(CFG.regra,E,U,T):'Não conclusivo',avisos,pad};
 }
 function calcFaixa(f,amb){
   const exc=(f.exc||[]).map(e=>{const c=num(e.c),dl=['se','sd','ie','id'].map(p=>num(e[p])-c);return{...e,dl,max:Math.max(0,...dl.filter(x=>!isNaN(x)).map(Math.abs)),ok:!isNaN(c)&&dl.some(x=>!isNaN(x))}}).filter(e=>e.ok);
@@ -1432,6 +1704,7 @@ function calcFaixa(f,amb){
 const lerFaixa=el=>{const o={};FK.forEach(k=>{const e=$k(el,k);o[k]=e?(e.type==='checkbox'?(e.checked?'1':''):e.value.trim()):''});
   o.padroes=[...el.querySelectorAll('.prow')].map(r=>{const p=$k(r,'pad').value,i=$k(r,'pfx').value;return p?p+(i!==''?'#'+i:''):''}).filter(Boolean);
   o.meds=medsDe(el);o.ncols=+el.dataset.nc||3;
+  o.bcomp=[...el.querySelectorAll('.incb-row')].map(r=>({name:r.querySelector('[data-b="name"]').value.trim(),value:r.querySelector('[data-b="value"]').value.trim(),dist:r.querySelector('[data-b="dist"]').value,k:r.querySelector('[data-b="k"]').value.trim(),veff:r.querySelector('[data-b="veff"]').value.trim()}));
   o.exc=[...el.querySelectorAll('.exb')].map(b=>({ref:$k(b,'er').value.trim(),...Object.fromEntries(['c','se','sd','ie','id'].map(p=>[p,b.querySelector(`[data-p=${p}]`).value.trim()]))}));return o};
 const medsDe=el=>[...el.querySelectorAll('.mtab tbody tr')].map(tr=>({r:tr.querySelector('.mr').value.trim(),ls:[...tr.querySelectorAll('.ml')].map(i=>i.value.trim())}));
 const isDr=el=>$k(el,'area').value==='Pressão'&&($k(el,'sentido').value||'').startsWith('Avan');
@@ -1457,6 +1730,14 @@ function fxChg(t){
   if(['un','area','sentido'].includes(k)){let nc=+el.dataset.nc||3;if(isDr(el))nc=Math.max(2,Math.ceil(nc/2)*2);tabRender(el,medsDe(el),nc)}
   faixaVis(el);calcular(el)}
 const FU=(k,l)=>`<div class="f"><select data-k="${k}" required><option value="" hidden></option>${unOpts()}</select><label>${l}</label></div>`;
+function incBAdd(button,data={}){
+  const faixa=button.closest('.faixa');if(!faixa)return;
+  const row=document.createElement('div');row.className='incb-row';
+  row.innerHTML=`<div class="f"><label>Componente / fonte</label><input data-b="name" placeholder="Ex.: estabilidade do banho" value="${esc(data.name||'')}"></div><div class="f"><label>Valor</label><input data-b="value" inputmode="decimal" placeholder="±a, U ou u" value="${esc(data.value||'')}"></div><div class="f"><label>Distribuição</label><select data-b="dist"><option value="retangular">Retangular · ±a</option><option value="triangular">Triangular · ±a</option><option value="u">Forma de U · ±a</option><option value="normal">Normal · U/k</option><option value="padrao">Já é u padrão</option></select></div><div class="f"><label>Fator k</label><input data-b="k" inputmode="decimal" value="${esc(data.k||'2')}"></div><div class="f"><label>Graus de liberdade ν</label><input data-b="veff" placeholder="inf" value="${esc(data.veff||'inf')}"></div><button type="button" class="btn btn-s btn-d" onclick="const f=this.closest('.faixa');this.closest('.incb-row').remove();calcular(f)">Remover</button>`;
+  row.querySelector('[data-b="dist"]').value=data.dist||'retangular';
+  row.querySelectorAll('input,select').forEach(el=>el.addEventListener('input',()=>calcular(el)));
+  faixa.querySelector('.incb-list').appendChild(row);calcular(row);
+}
 function adicionarFaixa(d){
   nFaixa++;d=d||{};const el=document.createElement('div');el.className='faixa';
   el.innerHTML=`<div class="fh"><b><i>Faixa ${nFaixa}</i><span class="fres"></span></b><a class="rm" onclick="this.closest('.faixa').remove()">Remover faixa</a></div><div class="fb">
@@ -1464,12 +1745,13 @@ function adicionarFaixa(d){
    <div class="fgrid">${Fx('nome','Nome da faixa')}${FU('un','Unidade')}${Fx('area','Área (preenchida pela unidade)','select',Object.keys(UNIDADES))}${Fx('min','Mínima')}${Fx('max','Máxima')}${Fx('div','Menor divisão')}${Fx('res','Resolução')}</div>
    <div class="fgrid">${Fx('tipo','Tipo do instrumento','select',['Digital','Analógico'])}<div class="v-ana">${Fx('interp','Interpolação da leitura','select',['1/2 da divisão','1/5 da divisão','1/10 da divisão'])}</div><div class="v-pres">${Fx('sentido','Sentido das leituras','select',['Sem avanço/recuo','Avanço e recuo (↑↓)'])}</div>${Fx('tol','Tolerância (ex: ±5)')}${Fx('modo','Modo da tolerância','select',MODOS)}<div class="v-mass">${Fx('classe','Classe metrológica','select',['I','II','III','IIII'])}</div><div class="v-mass">${Fx('ever','Divisão de verificação (e)')}</div><div class="v-mass">${Fx('dreal','Divisão real (d)')}</div><div class="v-mass">${Fx('portaria','Portaria / RTM aplicável')}</div><div class="v-mass">${Fx('ordem','Ordem / sequência de ensaio')}</div><div class="v-mass sub">Informe o enquadramento legal apenas após verificar a finalidade de uso da balança; a aplicação da Portaria pode variar conforme o uso.</div></div>
    <div class="v-vol vid"><span class="fsub">VIDRARIA: MÉTODO E DENSIDADE DA ÁGUA (Rw)</span><div class="fgrid">${Fx('metodo','Método do volume','select',['Comparação direta','Gravimétrico (ISO 4787 / 8655-6)'])}</div>
-    <div class="v-grav"><div class="fgrid">${Fx('rwmodo','Como definir Rw','select',['Calcular pela temperatura (Tanaka)','Informar densidade manualmente','Calcular com picnômetro e padrões'])}${Fx('vmodo','Pesagem do recipiente','select',['Tara (0 g)','Valor recipiente'])}<div class="v-mrec">${Fx('mrec','Massa do recipiente vazio (g)')}</div>${Fx('gama','γ do recipiente (×10⁻⁶ /°C)')}${Fx('tagua','Temperatura da água indicada (°C)')}<div class="v-rwm">${Fx('rw','Rw (g/cm³)')}</div></div>
+    <div class="v-grav"><div class="fgrid">${Fx('rwmodo','Como definir Rw','select',['Calcular pela temperatura (Tanaka)','Informar densidade manualmente','Calcular com picnômetro e padrões'])}${Fx('vmodo','Pesagem do recipiente','select',['Tara (0 g)','Valor recipiente'])}<div class="v-mrec">${Fx('mrec','Massa do recipiente vazio (g)')}</div>${Fx('gama','γ do recipiente (×10⁻⁶ /°C)')}${Fx('ugama','u(γ) padrão (×10⁻⁶ /°C)')}${Fx('tagua','Temperatura da água indicada (°C)')}<div class="v-rwm">${Fx('rw','Rw (g/cm³)')}${Fx('urw','u(Rw) padrão (g/cm³)')}</div></div>
     <label class="sw2 v-rwm" style="margin-bottom:14px"><input type="checkbox" data-k="ra0"> Desconsiderar o empuxo do ar (Ra = 0): use se a balança já corrige o empuxo</label>
-    <div class="fgrid v-rwp">${Fx('pvol','Volume do picnômetro a 20 °C (mL)')}${Fx('pgama','γ do picnômetro (×10⁻⁶ /°C)')}${Fx('pmv','Massa vazio (g)')}${Fx('pmc','Massa cheio (g)')}</div>
-    <div class="fgrid">${Fx('ra','Ra: densidade do ar (kg/m³, vazio = pelo ambiente)')}${Fx('rm','Rm: densidade dos pesos (kg/m³)')}</div><div class="rwsum sub"></div>
+    <div class="fgrid v-rwp">${Fx('pvol','Volume do picnômetro a 20 °C (mL)')}${Fx('upvol','u(V) padrão do picnômetro (mL)')}${Fx('pgama','γ do picnômetro (×10⁻⁶ /°C)')}${Fx('pmv','Massa vazio (g)')}${Fx('pmc','Massa cheio (g)')}</div>
+    <div class="fgrid">${Fx('ra','Ra: densidade do ar (kg/m³, vazio = pelo ambiente)')}${Fx('ura','u(Ra) padrão (kg/m³)')}${Fx('rm','Rm: densidade dos pesos (kg/m³)')}${Fx('urm','u(Rm) padrão (kg/m³)')}${Fx('balRes','Resolução da balança (g)')}}</div><div class="rwsum sub"></div>
     <div class="sub">Selecione nos padrões abaixo a balança (massa) e o termômetro da água. Com picnômetro, informe o volume do certificado.</div></div></div></div>
   <span class="fsub">PADRÕES UTILIZADOS (PADRÃO + FAIXA DO PADRÃO)</span><div class="padroes"></div><p class="sub padrão-regra">O primeiro padrão selecionado define a unidade da calibração. Correções compatíveis são somadas algebricamente; incertezas independentes são combinadas quadraticamente. Não selecione padrões de grandezas diferentes como se fossem contribuições da mesma medição.</p><button type="button" class="btn btn-s btn-o" style="margin-bottom:18px" onclick="adicionarPadrao(this)">+ Adicionar padrão</button>
+  <div class="incb-panel"><div class="incb-head"><div><b>COMPONENTES COMPLEMENTARES · TIPO B</b><small>Para efeitos documentados que não estejam representados pelos padrões, resolução ou repetitividade acima.</small></div><button type="button" class="btn btn-s btn-o" onclick="incBAdd(this)">+ Adicionar componente</button></div><div class="incb-list"></div><p class="sub">Informe o valor na mesma unidade do resultado: o valor-limite ±a, a incerteza expandida U com o fator k, ou a incerteza padrão u; a distribuição selecionada determina a conversão. O modelo combina componentes independentes por RSS e não estima covariâncias automaticamente. Para usos compartilhados da mesma balança no método gravimétrico, as contribuições de calibração são somadas conservadoramente.</p></div>
   <div class="mr2"><div class="pnl"><div class="pnl-h"><span>Medições</span>${Fx('refModo','Tipo da referência','select',REFS)}</div><div class="pnl-b"><div class="mtab-w"></div><div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><div class="mctl"><button type="button" onclick="colMais(this)" title="Adicionar leitura">+</button><button type="button" onclick="colMenos(this)" title="Remover leitura">−</button></div><button type="button" class="btn btn-s btn-o" style="margin-top:10px" onclick="linhaMais(this)">+ Referência</button></div></div></div>
   <div class="pnl"><div class="pnl-h"><span class="rt">Resultados</span>${Fx('erroView','Erro em','select',['Valor (unidade)','% da leitura','% do fundo de escala'])}</div><div class="pnl-b"><div class="resw"></div><div style="text-align:right"><button type="button" class="btn" onclick="calcular(this);toast('Cálculos atualizados.',1500)">Calibrar</button></div></div></div></div>
   <div class="v-mass"><span class="fsub" style="margin-top:22px">CÁLCULOS ESPECÍFICOS (MASSA / BALANÇA): EXCENTRICIDADE</span><div class="exs"></div><button type="button" class="btn btn-s btn-o" onclick="excMais(this)">+ Adicionar excentricidade</button></div></div>`;
@@ -1479,7 +1761,7 @@ function adicionarFaixa(d){
   const pad=el.querySelector('.padroes').nextElementSibling;(d.padroes||[]).forEach(p=>adicionarPadrao(pad,p));
   el.querySelectorAll('.pnl-h select').forEach(sl=>sl.onchange=()=>{if(sl.dataset.k==='refModo')tabRender(el,medsDe(el),+el.dataset.nc);calcular(el)});
   const meds=d.meds?.length?d.meds:[{r:'',ls:['','','']}],nc=d.ncols||Math.max(3,...meds.map(m=>m.ls.length));
-  tabRender(el,meds,nc);(d.exc||[]).forEach(e=>excMais(el,e));faixaVis(el);calcular(el);
+  tabRender(el,meds,nc);(d.exc||[]).forEach(e=>excMais(el,e));(d.bcomp||[]).forEach(b=>incBAdd(el.querySelector('.incb-head .btn'),b));faixaVis(el);calcular(el);
 }
 const padFxOpt=pid=>{const p=padroesBD.find(x=>String(x.id)===String(pid));return '<option value="">Faixa: automática</option>'+((p&&p.faixas)||[]).map((q,i)=>`<option value="${i}">${esc(q.area)}: ${esc(q.min)} a ${esc(q.max)} ${esc(q.un||'')}</option>`).join('')};
 function unidadeDaPrimeiraReferencia(el,row){
@@ -1528,10 +1810,10 @@ function calcular(x){
   el.querySelectorAll('.exb').forEach(b=>{const c=num(b.querySelector('[data-p=c]').value);b.querySelectorAll('.ec').forEach(c2=>{const k=c2.className.split(' ')[1],v=num(c2.querySelector('input').value);c2.querySelector('.ed').textContent=(k==='c'||isNaN(v)||isNaN(c))?'—':'Δ '+sg(v-c,4)})});
   const fE=p=>vw.startsWith('% da')?(p.Xpad?sg(p.E/Math.abs(p.Xpad)*100,2)+' %':'—'):vw.startsWith('% do')?sg(p.E/Math.abs(num(d.max)-num(d.min))*100,2)+' %':sg(p.E,p.dd)+' '+un;
   const bd=p=>p.dec==='Aceito'?'ok':p.dec==='Rejeitado'?'bad':'warn',ve=v=>isFinite(v)?Math.floor(v):'∞';
-  const semCorr=R.pts.some(p=>!p.pad),warn=(semCorr?`<div class="warnb" style="border-left-color:#dc2626">Valores não corrigidos: nenhum padrão/faixa cobre alguma referência. Escolha o padrão e a faixa do padrão.</div>`:'')+(R.maior?`<div class="warnb"><span><b>Maior erro sistemático:</b> ${fE(R.maior)} (referência <b>${esc(R.maior.refTxt)} ${esc(un)}</b>)</span></div>`:'');
+  const semCorr=R.pts.some(p=>!p.pad||!p.pad.membros?.length),incompletos=R.pts.filter(p=>!p.complete),warn=(semCorr?`<div class="warnb" style="border-left-color:#dc2626">Valores não corrigidos: nenhum padrão/faixa válido cobre alguma referência. Escolha o padrão e a faixa do padrão.</div>`:'')+(incompletos.length?`<div class="warnb" style="border-left-color:#dc2626"><b>Orçamento de incerteza incompleto.</b> A incerteza expandida (U) e a declaração de conformidade foram suspensas até que os itens pendentes sejam preenchidos.</div>`:'')+(R.maior?`<div class="warnb"><span><b>Maior erro sistemático:</b> ${fE(R.maior)} (referência <b>${esc(R.maior.refTxt)} ${esc(un)}</b>)</span></div>`:'');
   el.querySelector('.resw').innerHTML=warn+(R.pts.map(p=>`<details class="rd"><summary><span>Referência ${esc(p.refTxt)} (${esc(un)})</span><span><b>${fE(p)}</b> <span class="badge ${bd(p)}">${p.dec}</span></span></summary><div>
-   <table><tbody><tr><th>Valor corrigido do padrão</th><td>${fx(p.Xpad,p.dd)}</td><th>Média das leituras (N=${p.n})</th><td>${fx(p.mean,p.dd)}</td></tr><tr><th>Erro (E)</th><td>${fE(p)}</td><th>Repetitividade (s)</th><td>${fx(p.s,p.dd+1)}</td></tr><tr><th>Incerteza combinada (uc)</th><td>${fx(p.uc,5)}</td><th>veff / k</th><td>${ve(p.veff)} / ${p.k.toFixed(2)}</td></tr><tr><th>Incerteza expandida (U)</th><td>${fx(p.U,p.d)}</td><th>Tolerância (T)</th><td>${isNaN(p.T)?'—':fx(p.T,p.dd+1)}</td></tr>${p.h>0?`<tr><th>Histerese (h)</th><td colspan="3">${fx(p.h,p.dd+1)}</td></tr>`:''}</tbody></table>
-   <table><thead><tr><th>Componente de incerteza</th><th>Distribuição</th><th>u</th><th>ν</th><th>%</th></tr></thead><tbody>${p.C.map(c=>`<tr><td>${c[0]}</td><td>${c[1]}</td><td>${fx(c[2],5)}</td><td>${ve(c[3])}</td><td>${(c[2]**2/p.uc**2*100).toFixed(1)}</td></tr>`).join('')}</tbody></table>${p.avisos.map(a=>`<div class="sub">${a}</div>`).join('')}</div></details>`).join('')||'<div class="empty">Informe as referências e leituras.</div>');
+   <table><tbody><tr><th>Valor corrigido do padrão</th><td>${fx(p.Xpad,p.dd)}</td><th>Média das leituras (N=${p.n})</th><td>${fx(p.mean,p.dd)}</td></tr><tr><th>Erro (E)</th><td>${fE(p)}</td><th>Repetitividade (s)</th><td>${fx(p.s,p.dd+1)}</td></tr><tr><th>Incerteza combinada (uc)</th><td>${p.complete?fx(p.uc,5):'Pendente'}</td><th>veff / k</th><td>${p.complete?ve(p.veff)+' / '+p.k.toFixed(2):'—'}</td></tr><tr><th>Incerteza expandida (U)</th><td>${p.complete?fx(p.U,p.d):'Não calculada — orçamento incompleto'}</td><th>Tolerância (T)</th><td>${isNaN(p.T)?'—':fx(p.T,p.dd+1)}</td></tr>${p.h>0?`<tr><th>Histerese (h)</th><td colspan="3">${fx(p.h,p.dd+1)}</td></tr>`:''}</tbody></table>
+   <table><thead><tr><th>Componente de incerteza</th><th>Distribuição</th><th>u</th><th>ν</th><th>%</th></tr></thead><tbody>${p.C.map(c=>`<tr><td>${esc(c[0])}</td><td>${esc(c[1])}</td><td>${fx(c[2],5)}</td><td>${ve(c[3])}</td><td>${(c[2]**2/p.uc**2*100).toFixed(1)}</td></tr>`).join('')}</tbody></table>${[...p.avisos,...(p.pending||[]).map(x=>'Pendente: '+x)].map(a=>`<div class="sub">${esc(a)}</div>`).join('')}</div></details>`).join('')||'<div class="empty">Informe as referências e leituras.</div>');
 }
 
 /* ---------- PADRÕES ---------- */
@@ -1670,14 +1952,14 @@ function renderBiblioteca(){
 function addBiblio(i){const b=BIB[i];const existe=procBD.some(p=>p.interno===b[2]);if(existe)return toast('Esta referência já está nos seus procedimentos.',3000);const p={id:uid(),nome:b[3],interno:b[2],status:'Ativo',conf:'Recomendado',link:b[4]||'',versao:'',desc:`${b[1]} | ${b[0]}`};procBD.push(p);if(!persistir()){procBD=procBD.filter(x=>x.id!==p.id);return}atualizarSelects();renderBiblioteca();renderProcs();confirmarAcao('Procedimento','adicionado da biblioteca',{'Código interno':p.interno,'Referência':p.desc,'Nome':p.nome,'Status':p.status})}
 
 /* ---------- MENU, TEMA E CONFIGURAÇÕES ---------- */
-const IC={dashboard:'<rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/>',
+const IC={institucional:'<path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 9h.01M15 9h.01"/>' ,dashboard:'<rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/>',
 calibracao:'<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',
 equipamentos:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/>',
 padroes:'<path d="M12 3v18M5 21h14M5 7h14"/><path d="M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/>',
 clientes:'<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M10 21v-4h4v4"/>',
 procedimentos:'<rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/>',
 config:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>'};
-const MENU=[['PRINCIPAL'],['dashboard','Visão Geral'],['calibracao','Nova Calibração'],['equipamentos','Equipamentos Emitidos'],['OPERAÇÃO'],['orcamentos','Orçamentos'],['ordens','Ordens de Serviço'],['preventivas','Manutenção Preventiva'],['producao','Produção'],['CADASTROS'],['padroes','Padrões e Rastreabilidade'],['clientes','Clientes e Empresas'],['procedimentos','Procedimentos'],['SISTEMA'],['config','Configurações']];
+const MENU=[['NEXUS'],['institucional','Institucional'],['PRINCIPAL'],['dashboard','Visão Geral'],['calibracao','Nova Calibração'],['equipamentos','Equipamentos Emitidos'],['OPERAÇÃO'],['orcamentos','Orçamentos'],['ordens','Ordens de Serviço'],['preventivas','Manutenção Preventiva'],['producao','Produção'],['CADASTROS'],['padroes','Padrões e Rastreabilidade'],['clientes','Clientes e Empresas'],['procedimentos','Procedimentos'],['SISTEMA'],['config','Configurações']];
 function montarMenu(){let i=0;$('menu').innerHTML=MENU.map(m=>m.length===1?`<small>${m[0]}</small>`:`<a id="m-${m[0]}" style="animation-delay:${(++i)*60}ms" onclick="${m[0]==='calibracao'?'novaCalibracao()':`switchTab('${m[0]}')`}"><svg viewBox="0 0 24 24">${IC[m[0]]}</svg><span>${m[1]}</span></a>`).join('')}
 let CFG={tema:'claro',cor:'#4f46e5',anim:true,usarAssin:true,capa:true,regra:'Aceitação protegida (w = U)',valFmt:'Mês/ano',perfil:'Administrador',foto:'',logo:'',assin:''};
 const CK='metrologia_cfg',CFG_CAMPOS=['nome','cargo','reg','email','tel','lab','labcnpj','labacr','labend','labcid','user','perfil','regra','valFmt'];
@@ -1982,7 +2264,7 @@ function renderDashboard(){
   $('charts').innerHTML=`<div class="card pad"><div class="top" style="margin-bottom:4px"><h3>Produtividade do laboratório</h3><div class="seg">${[['emissoes','Emissões'],['equipe','Equipe'],['areas','Áreas'],['producao','Produção']].map(([k,l])=>`<button class="${k===DM?'on':''}" onclick="DM='${k}';renderDashboard()">${l}</button>`).join('')}</div></div>
    <div class="pstrip">${st('Emitidos no mês',cur,prev?`${cur>=prev?'+':''}${Math.round((cur-prev)/prev*100)}% vs. mês anterior`:'mês anterior sem emissões')}${st('Ciclo médio',ciclo==null?'—':ciclo+' d','da entrada à saída das ordens')}${st('Ordens em aberto',abertas,'em produção')}${st('Taxa de aprovação',apr+rep?Math.round(apr/(apr+rep)*100)+'%':'—','aprovados / decididos')}</div>${body}</div>
    <div class="card pad"><h3>Validade das calibrações</h3>${vb('Vigentes',vig,'#16a34a')}${vb('Vencem em 30 dias',a30,'#f59e0b')}${vb('Vencidas',ven,'#dc2626')}</div>`;
-  $('dash-body').innerHTML=certificadosBD.slice(0,5).map(c=>{const ini=cliNome(c.cliente).split(' ').slice(0,2).map(w=>w[0]).join('');
+  $('dash-body').innerHTML=certificadosOrdenados().slice(0,5).map(c=>{const ini=cliNome(c.cliente).split(' ').slice(0,2).map(w=>w[0]).join('');
     return `<tr><td><div class="cell"><span class="ic">${esc(c.num.slice(3,7))}</span><div><strong>${esc(c.num)}</strong><span class="sub">Emitido em ${fmt(c.emissao||c.data)}</span></div></div></td><td><strong>${esc(c.equip)}</strong><span class="sub">${esc(c.tag)} | ${esc(c.fabricante)}</span></td><td><div class="cell"><span class="av">${esc(ini)}</span>${esc(cliNome(c.cliente))}</div></td><td>${fmt(c.data)}</td><td class="${venceu(c)?'venc':''}">${c.validade?fmt(c.validade):'Sem validade'}</td><td>${badge(c.status)}</td><td><button class="btn btn-s btn-o" onclick="visualizar(${c.id})">Ver</button></td></tr>`}).join('')||'<tr><td colspan="7" class="empty">Nenhum certificado emitido.</td></tr>';
   requestAnimationFrame(()=>requestAnimationFrame(()=>{
     document.querySelectorAll('#kpis circle[data-d]').forEach(c=>{const d=+c.dataset.d;c.style.strokeDasharray=`${d} ${100-d}`});
@@ -2113,7 +2395,7 @@ function montarOperacao(){
    ${S('Checklist de manutenção preventiva','[C] Conforme  |  [NC] Não conforme  |  [NA] Não aplicável')}<div class="secbox">${R(F('pv-tpl','Modelo de checklist','select',Object.keys(TPL)))}<div id="pv-chk"></div><button class="btn btn-s btn-o" style="margin-bottom:14px" onclick="chkAdd()">+ Adicionar item</button></div>
    ${S('Ajustes, observações e parecer','Ajustes realizados, peças substituídas e parecer técnico.')}<div class="secbox">${R(F('pv-ajustes','Ajustes realizados / peças substituídas','area'),F('pv-obs','Observações e parecer técnico','area'))}${R(F('pv-parecer','Parecer técnico','select',['Apto ao uso','Encaminhar para manutenção corretiva']),F('pv-data','Data da manutenção *','date'),F('pv-prox','Próxima preventiva','date'),F('pv-por','Realizado por'))}</div>
    <div class="sticky"><button class="btn btn-o" onclick="vista('pv','lista')">Cancelar</button><button class="btn" onclick="salvarPrev()">Salvar manutenção</button></div></div>`;
-  $('producao').innerHTML=`<div class="top"><div><h2>Produção</h2><span class="sub">Fluxo das ordens de serviço, da entrada à revisão técnica e expedição.</span></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-o" onclick="relProd()">Relatório de produção (PDF)</button><button class="btn" onclick="novoOS()">+ Nova ordem</button></div></div><div id="pd-kpis" class="prod-metrics"></div><div class="filters" style="grid-template-columns:1fr 1fr">${F('pd-ft','Prioridade','select',['Todos','Baixa','Normal','Alta','Urgente'])}${F('pd-fq','Buscar por nº, cliente ou equipamento')}</div><div class="kb" id="kb"></div>`;
+  $('producao').innerHTML=`<div class="top"><div><h2>Gestão de produção</h2><span class="sub">Fluxo integrado de entradas, produtos, peças e serviços — do recebimento à expedição.</span></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-o" onclick="relProd()">Relatório de produção (PDF)</button><button class="btn btn-o" onclick="novoOS();set('os-tipo','Ordem de entrada');atualizarSelectVisual($('os-tipo'))">+ Registrar entrada</button><button class="btn" onclick="novoOS()">+ Nova ordem de serviço</button></div></div><div id="pd-kpis" class="prod-metrics"></div><div class="filters" style="grid-template-columns:repeat(auto-fit,minmax(185px,1fr))">${F('pd-tipo','Tipo de registro','select',['Todos','Ordem de entrada','Ordem de serviço'])}${F('pd-ft','Prioridade','select',['Todos','Baixa','Normal','Alta','Urgente'])}${F('pd-de','Prazo a partir de','date')}${F('pd-fq','Buscar por nº, cliente, equipamento, produto ou serviço')}</div><div class="kb" id="kb"></div>`;
   ['oc-tsrv','oc-tprd','oc-ttot','os-tsrv','os-tprd','os-ttot','oc-num','os-num'].forEach(i=>$(i).readOnly=true);
   set('os-mes',hoje().slice(0,7));
   $('os-tipo').addEventListener('change',()=>{});$('pv-tpl').addEventListener('change',()=>{chkCarregar(val('pv-tpl'))});
@@ -2145,10 +2427,13 @@ function aprovarOrc(id){const o=orcBD.find(x=>x.id===id);if(!o)return;o.status='
 function excluirOrc(id){const o=orcBD.find(x=>x.id===id);if(o&&confirm('Excluir este orçamento?')){orcBD=orcBD.filter(x=>x.id!==id);if(!persistir())return;renderOrc();confirmarAcao('Orçamento','excluído',{'Número':o.num,'Cliente':cliNome(o.cliente)})}}
 function orcParaOS(id){const o=orcBD.find(x=>x.id===id);if(!o)return;novoOS();set('os-cliente',o.cliente);set('os-sit','ORÇAMENTO APROVADO');set('os-orcrev',o.num);set('os-pedcli',o.pedcli);set('os-vend',o.vend);$('os-srv').innerHTML='';$('os-prd').innerHTML='';(o.srv||[]).forEach(r=>itAdd('os','srv',r));(o.prd||[]).forEach(r=>itAdd('os','prd',r));set('os-desc',o.desc);set('os-dmod',o.dmod);set('os-frete',o.frete);o.status='Convertido';if(!persistir())return;totais('os');confirmarAcao('Orçamento','convertido em ordem',{'Orçamento':o.num,'Cliente':cliNome(o.cliente),'Próximo passo':'Revise os dados e salve a ordem de serviço.'})}
 /* ordens */
-function eqAdd(d={}){const b=document.createElement('div');b.className='fx';b.style.cssText='padding:16px;margin-bottom:14px';
-  b.innerHTML=`<div class="top" style="margin-bottom:12px"><b class="sub">EQUIPAMENTO</b><a class="rm" onclick="this.closest('.fx').remove()">Remover</a></div>${R(...EQF.slice(0,4).map(f=>Fx(f[0],f[1])))}${R(...EQF.slice(4).map(f=>Fx(f[0],f[1],'area')))}`;
-  EQF.forEach(f=>{const e=$k(b,f[0]);if(e)e.value=d[f[0]]??''});$('os-eqs').appendChild(b)}
-const eqLer=()=>[...$('os-eqs').querySelectorAll('.fx')].map(b=>Object.fromEntries(EQF.map(f=>[f[0],($k(b,f[0])?.value||'').trim()]))).filter(e=>e.eq);
+function eqAdd(d={}){const b=document.createElement('div');b.className='fx eq-card';b.style.cssText='padding:16px;margin-bottom:14px';
+  b.innerHTML=`<div class="eq-orderbar"><b class="sub eq-order-label">EQUIPAMENTO</b><div class="eq-order-actions"><button type="button" class="btn btn-s btn-o" title="Mover equipamento para cima" aria-label="Mover equipamento para cima" onclick="eqMover(this,-1)">↑</button><button type="button" class="btn btn-s btn-o" title="Mover equipamento para baixo" aria-label="Mover equipamento para baixo" onclick="eqMover(this,1)">↓</button><button type="button" class="btn btn-s btn-d" onclick="eqRemover(this)">Remover</button></div></div>${R(...EQF.slice(0,4).map(f=>Fx(f[0],f[1])))}${R(...EQF.slice(4).map(f=>Fx(f[0],f[1],'area')))}`;
+  EQF.forEach(f=>{const e=$k(b,f[0]);if(e)e.value=d[f[0]]??''});$('os-eqs').appendChild(b);eqRenumerar()}
+function eqRenumerar(){const cards=[...$('os-eqs').querySelectorAll('.eq-card')];cards.forEach((card,i)=>{card.querySelector('.eq-order-label').textContent=`EQUIPAMENTO ${String(i+1).padStart(2,'0')}`;const btns=card.querySelectorAll('.eq-order-actions button');btns[0].disabled=i===0;btns[1].disabled=i===cards.length-1})}
+function eqMover(button,direcao){const box=$('os-eqs'),card=button.closest('.eq-card'),cards=[...box.querySelectorAll('.eq-card')],i=cards.indexOf(card),dest=i+direcao;if(dest<0||dest>=cards.length)return;if(direcao<0)box.insertBefore(card,cards[dest]);else box.insertBefore(cards[dest],card);eqRenumerar()}
+function eqRemover(button){button.closest('.eq-card').remove();eqRenumerar()}
+const eqLer=()=>[...$('os-eqs').querySelectorAll('.eq-card')].map(b=>Object.fromEntries(EQF.map(f=>[f[0],($k(b,f[0])?.value||'').trim()]))).filter(e=>e.eq);
 function tecAdd(v=''){const d=document.createElement('div');d.style.cssText='display:flex;gap:12px;margin-bottom:14px;max-width:560px';d.innerHTML=`<div style="flex:1">${Fx('tec','Técnico')}</div><a class="rm" style="margin-top:12px" onclick="this.parentElement.remove()">Remover</a>`;$k(d,'tec').value=v;$('os-tecs').appendChild(d)}
 const tecLer=()=>[...$('os-tecs').querySelectorAll('[data-k=tec]')].map(e=>e.value.trim()).filter(Boolean);
 function renderOS(){
@@ -2171,36 +2456,41 @@ function novaCalibracaoOS(id){const o=osBD.find(x=>x.id===id),e=(o.eqs||[])[0]||
 function csvOS(){const l=[['Nº','Tipo','Cliente','Entrada','Saída','Situação','Etapa']].concat(osBD.map(o=>[o.num,o.tipo,cliNome(o.cliente),o.ent,o.sai||'',o.sit,o.etapa||'']));baixarArq(new Blob(['\ufeff'+l.map(r=>r.map(x=>`"${String(x).replace(/"/g,'""')}"`).join(';')).join('\n')],{type:'text/csv'}),`ordens_${hoje()}.csv`)}
 /* produção (kanban) */
 function renderProd(){
-  const fp=val('pd-ft'),q=norm(val('pd-fq')),hj=hoje(),todas=osBD.filter(o=>o.tipo!=='Ordem de entrada');
-  const L=todas.filter(o=>(!fp||fp==='Todos'||o.prio===fp)&&(!q||norm([o.num,cliNome(o.cliente),(o.eqs||[]).map(e=>e.eq+' '+(e.serie||'')).join(' ')].join(' ')).includes(q)));
-  const atrasadas=todas.filter(o=>o.etapa!=='Concluído'&&o.prazo&&o.prazo<hj).length;
-  const venceHoje=todas.filter(o=>o.etapa!=='Concluído'&&o.prazo===hj).length;
-  const abertas=todas.filter(o=>(o.etapa||'Recebido')!=='Concluído').length;
-  const concluidas=todas.filter(o=>(o.etapa||'Recebido')==='Concluído').length;
-  $('pd-kpis').innerHTML=[[abertas,'Ordens em andamento','Aguardando conclusão'],[atrasadas,'Prazos vencidos','Exigem priorização'],[venceHoje,'Prazo para hoje','Ordens com entrega prevista hoje'],[concluidas,'Ordens concluídas','Etapa final do fluxo']].map(([v,t,d])=>`<div class="prod-metric"><strong>${v}</strong><span>${t}</span><small>${d}</small></div>`).join('');
-  const descricoes={'Recebido':'Registro e conferência inicial','Triagem':'Inspeção e definição do serviço','Em calibração':'Execução do procedimento metrológico','Revisão técnica':'Conferência dos resultados e registros','Aprovação':'Liberação técnica antes da entrega','Expedição':'Preparação e devolução ao cliente','Concluído':'Entrega e fechamento da ordem'};
+  const fp=val('pd-ft'),tipo=val('pd-tipo'),de=val('pd-de'),q=norm(val('pd-fq')),hj=hoje(),todas=[...osBD];
+  const pesquisar=o=>[o.num,cliNome(o.cliente),(o.eqs||[]).map(e=>[e.eq,e.serie,e.marca,e.modelo].join(' ')).join(' '),(o.prd||[]).map(e=>[e.d,e.det].join(' ')).join(' '),(o.srv||[]).map(e=>[e.d,e.det].join(' ')).join(' ')].join(' ');
+  const L=todas.filter(o=>(!tipo||tipo==='Todos'||o.tipo===tipo)&&(!fp||fp==='Todos'||o.prio===fp)&&(!de||!o.prazo||o.prazo>=de)&&(!q||norm(pesquisar(o)).includes(q)));
+  const abertas=L.filter(o=>(o.etapa||'Recebido')!=='Concluído').length;
+  const entradas=L.filter(o=>o.tipo==='Ordem de entrada').length;
+  const produtos=L.reduce((a,o)=>a+(o.prd||[]).reduce((b,r)=>b+(+r.q||0),0),0);
+  const servicos=L.reduce((a,o)=>a+(o.srv||[]).reduce((b,r)=>b+(+r.q||0),0),0);
+  const atrasadas=L.filter(o=>o.etapa!=='Concluído'&&o.prazo&&o.prazo<hj).length;
+  const concluidas=L.filter(o=>(o.etapa||'Recebido')==='Concluído').length;
+  $('pd-kpis').innerHTML=[[abertas,'Registros em andamento','Entradas e serviços ativos'],[entradas,'Ordens de entrada','Equipamentos aguardando ou em triagem'],[produtos,'Unidades de produtos / peças','Somatório das quantidades nas ordens filtradas'],[servicos,'Unidades de serviços','Somatório das quantidades de serviços'],[atrasadas,'Prazos vencidos','Exigem priorização'],[concluidas,'Concluídos','Fluxo encerrado']].map(([v,t,d])=>`<div class="prod-metric"><strong>${v}</strong><span>${t}</span><small>${d}</small></div>`).join('');
+  const descricoes={'Recebido':'Conferência inicial, documentação e identificação','Triagem':'Inspeção, escopo, orçamento e planejamento','Em calibração':'Execução de serviços e preparação de produtos / peças','Revisão técnica':'Conferência técnica, dados e rastreabilidade','Aprovação':'Liberação e aprovação antes da entrega','Expedição':'Preparação, embalagem e devolução ao cliente','Concluído':'Entrega confirmada e encerramento'};
   $('kb').innerHTML=ETAPAS.map(etapa=>{
     const c=L.filter(o=>(o.etapa||'Recebido')===etapa);
     const cards=c.map(o=>{
-      const atrasado=!!(o.prazo&&o.prazo<hj&&etapa!=='Concluído');
-      const equipamento=(o.eqs||[])[0]||{},proxima=ETAPAS[Math.min(ETAPAS.length-1,ETAPAS.indexOf(etapa)+1)];
+      const atrasado=!!(o.prazo&&o.prazo<hj&&etapa!=='Concluído'),equipamentos=o.eqs||[],equipamento=equipamentos[0]||{},itens=(o.prd||[]).length,servicosN=(o.srv||[]).length,t=totaisDe(o);
+      const produtosResumo=(o.prd||[]).map(r=>`${r.d||'Produto'} ×${r.q||1}`).join(' · '),servicosResumo=(o.srv||[]).map(r=>`${r.d||'Serviço'} ×${r.q||1}`).join(' · ');
       return `<div class="kd ${atrasado?'late':''}" draggable="true" ondragstart="event.dataTransfer.setData('t','${o.id}')">
-        <div class="kd-top"><b>${esc(o.num)}</b><span class="badge ${{Urgente:'bad',Alta:'warn',Normal:'info',Baixa:'ok'}[o.prio]||'info'}">${esc(o.prio||'Normal')}</span></div>
-        <div style="margin-top:8px;font-weight:650;line-height:1.35">${esc(equipamento.eq||'Equipamento não informado')}</div>
-        <small>${esc(cliNome(o.cliente))}</small>
-        <div class="kd-meta"><div><b>Prazo:</b> <span class="${atrasado?'bad2':''}">${o.prazo?fmt(o.prazo):'Não definido'}${atrasado?' · ATRASADA':''}</span></div><div><b>Técnico:</b> ${esc((o.tecnicos||[]).filter(Boolean)[0]||'A designar')}</div><div><b>Situação:</b> ${esc(o.sit||'EM ABERTO')}</div></div>
-        <div class="kd-actions"><button class="btn btn-s btn-o" onclick="editarOS(${o.id})">Abrir ordem</button>${etapa!=='Concluído'?`<button class="btn btn-s" onclick="avancarOS(${o.id})">Avançar →</button>`:''}</div>
+        <div class="kd-top"><b>${esc(o.num)}</b><span class="badge ${o.tipo==='Ordem de entrada'?'info': 'ok'}">${o.tipo==='Ordem de entrada'?'Entrada':'Serviço'}</span></div>
+        <div style="margin-top:8px;font-weight:700;line-height:1.35">${esc(cliNome(o.cliente))}</div>
+        <div class="kd-product">${esc(equipamento.eq||'Sem equipamento descrito')}${equipamentos.length>1?` <span class="sub">+ ${equipamentos.length-1} item(ns)</span>`:''}</div>
+        ${(produtosResumo||servicosResumo)?`<div class="kd-work">${produtosResumo?`<div><b>Produtos / peças:</b> ${esc(produtosResumo)}</div>`:''}${servicosResumo?`<div><b>Serviços:</b> ${esc(servicosResumo)}</div>`:''}</div>`:''}
+        <div class="kd-meta"><div><b>Prioridade:</b> ${esc(o.prio||'Normal')}</div><div><b>Prazo:</b> <span class="${atrasado?'bad2':''}">${o.prazo?fmt(o.prazo):'Não definido'}${atrasado?' · ATRASADA':''}</span></div><div><b>Responsável:</b> ${esc((o.tecnicos||[]).filter(Boolean)[0]||'A designar')}</div><div><b>Produtos / peças:</b> ${itens} linha(s) · <b>Serviços:</b> ${servicosN} linha(s)</div><div><b>Situação:</b> ${esc(o.sit||'EM ABERTO')}</div>${t.t>0?`<div><b>Valor estimado:</b> ${brl(t.t)}</div>`:''}</div>
+        <div class="kd-actions"><button class="btn btn-s btn-o" onclick="editarOS(${o.id})">Abrir registro</button><button class="btn btn-s btn-o" onclick="docOS(${o.id})">Documento</button>${etapa!=='Concluído'?`<button class="btn btn-s" onclick="avancarOS(${o.id})">Avançar →</button>`:''}</div>
       </div>`;
     }).join('');
-    return `<div class="kc" ondragover="event.preventDefault();this.classList.add('over')" ondragleave="this.classList.remove('over')" ondrop="moverOS(event,'${etapa}')"><h4><span>${esc(etapa)}</span><span class="badge info">${c.length}</span></h4><p class="kc-desc">${descricoes[etapa]||''}</p>${cards||'<div class="kc-empty">Nenhuma ordem nesta etapa.<br>Arraste uma ordem para cá para atualizar o fluxo.</div>'}</div>`
+    return `<div class="kc" ondragover="event.preventDefault();this.classList.add('over')" ondragleave="this.classList.remove('over')" ondrop="moverOS(event,'${etapa}')"><h4><span>${esc(etapa)}</span><span class="badge info">${c.length}</span></h4><p class="kc-desc">${descricoes[etapa]||''}</p>${cards||'<div class="kc-empty">Nenhum registro nesta etapa.<br>Arraste uma ordem para atualizar o fluxo.</div>'}</div>`
   }).join('');
 }
+
 function moverOS(ev,etapa){
   ev.preventDefault();document.querySelectorAll('.kc.over').forEach(e=>e.classList.remove('over'));
   const o=osBD.find(x=>String(x.id)===String(ev.dataTransfer.getData('t')));if(!o)return;
   const anterior=o.etapa||'Recebido';if(anterior===etapa){renderProd();return}
   o.etapa=etapa;if(etapa==='Concluído'){o.sit='REALIZADO';o.sai=o.sai||hoje()}else if(o.sit==='EM ABERTO')o.sit='EM ANDAMENTO';
-  if(!persistir())return;renderOS();renderProd();confirmarAcao('Ordem de serviço','atualizada',{'Nº da ordem':o.num,'Equipamento':(o.eqs||[])[0]?.eq||'Não informado','Etapa anterior':anterior,'Nova etapa':etapa,'Situação':o.sit||'EM ANDAMENTO'});
+  if(!persistir())return;renderOS();renderProd();confirmarAcao(o.tipo==='Ordem de entrada'?'Ordem de entrada':'Ordem de serviço','atualizada',{'Nº da ordem':o.num,'Equipamentos':(o.eqs||[]).length,'Etapa anterior':anterior,'Nova etapa':etapa,'Situação':o.sit||'EM ANDAMENTO'});
 }
 /* preventivas */
 function chkAdd(t='',s='C'){const d=document.createElement('div');d.className='ckr';d.innerHTML=`<input class="ckt" placeholder="Item do checklist" value="${esc(t)}"><select class="cks"><option>C</option><option>NA</option><option>NC</option></select><a class="rm" onclick="this.parentElement.remove()">remover</a>`;d.querySelector('.cks').value=s;$('pv-chk').appendChild(d)}
@@ -2236,11 +2526,34 @@ function orcHTML(o){
     (pc.length?scS('PAGAMENTO')+tabRows(['Parcela','Vencimento','Valor'],pc.map(x=>[x.n,fmt(x.venc),brl(x.v)])):(o.pag?scS('PAGAMENTO')+`<p>${esc(o.pag)}</p>`:''))+(o.obs?scS('OBSERVAÇÕES')+`<p>${esc(o.obs)}</p>`:'')+
     `<div style="display:flex;justify-content:space-between;gap:40px;margin-top:60px"><div style="flex:1;text-align:center;border-top:1px solid #1b2430;padding-top:6px">${esc(o.vend||CFG.nome||'Responsável comercial')}<br><small>${esc(CFG.lab||'Laboratório')}</small></div><div style="flex:1;text-align:center;border-top:1px solid #1b2430;padding-top:6px">${esc(cl.nome||'Cliente')}<br><small>De acordo</small></div></div>`)(1,1)}
 function osHTML(o){
-  const cl=clientesBD.find(c=>c.id==o.cliente)||{},ent=o.tipo==='Ordem de entrada';
-  return pgW(ent?'ORDEM DE ENTRADA':'ORDEM DE SERVIÇO',o.num,o.ent)(scS('CLIENTE')+cliBlock(cl)+scS('DADOS DA ORDEM')+kv([['Situação',o.sit],['Entrada',`${fmt(o.ent)} ${o.enth||''}`],['Saída',o.sai?`${fmt(o.sai)} ${o.saih||''}`:''],['Prioridade',o.prio],['Canal de venda',o.canal],['Centro de custo',o.cc],['Vendedor',o.vend],['Técnico(s)',(o.tecnicos||[]).join(', ')],['Etapa',o.etapa],['Prazo',o.prazo?fmt(o.prazo):'']])+xtraHTML(o,OS_X)+
-    scS('EQUIPAMENTOS')+(o.eqs||[]).map((e,i)=>`<div class="rb"><b>Equipamento ${i+1}: ${esc(e.eq)}</b> | Marca: ${esc(e.marca||'—')} | Modelo: ${esc(e.modelo||'—')} | Série: ${esc(e.serie||'—')}${[['Condições',e.cond],['Defeitos',e.def],['Acessórios',e.acess],['Solução',e.sol],['Laudo',e.laudo],['Termos',e.termos]].filter(x=>x[1]).map(x=>`<br><b>${x[0]}:</b> ${esc(x[1])}`).join('')}</div>`).join('')+
-    (!ent&&(o.prd||[]).length?scS('PRODUTOS E PEÇAS')+itensHTML(o.prd,'Produto'):'')+(!ent&&(o.srv||[]).length?scS('SERVIÇOS E MÃO DE OBRA')+itensHTML(o.srv,'Serviço'):'')+endBlock(o)+(!ent?scS('TOTAL')+(totHTML(o,true)||'<p>Valores sob consulta.</p>'):'')+(o.obs?scS('OBSERVAÇÕES')+`<p>${esc(o.obs)}</p>`:'')+
-    `<div style="display:flex;justify-content:space-between;gap:40px;margin-top:60px"><div style="flex:1;text-align:center;border-top:1px solid #1b2430;padding-top:6px">${esc((o.tecnicos||[])[0]||'Responsável técnico')}<br><small>${ent?'Recebido por':'Técnico responsável'}</small></div><div style="flex:1;text-align:center;border-top:1px solid #1b2430;padding-top:6px">${esc(o.entregue||cl.nome||'Cliente')}<br><small>${ent?'Entregue por':'Cliente'}</small></div></div>`)(1,1)}
+  const cl=clientesBD.find(c=>c.id==o.cliente)||{},ent=o.tipo==='Ordem de entrada',eqs=o.eqs||[];
+  const dados=kv([['Tipo',o.tipo],['Situação',o.sit],['Entrada',`${fmt(o.ent)} ${o.enth||''}`],['Saída',o.sai?`${fmt(o.sai)} ${o.saih||''}`:''],['Prioridade',o.prio],['Canal',o.canal],['Centro de custo',o.cc],['Vendedor',o.vend],['Técnico(s)',(o.tecnicos||[]).join(', ')],['Etapa',o.etapa],['Prazo',o.prazo?fmt(o.prazo):'']]);
+  const entradaInfo=scS('CONFERÊNCIA DO RECEBIMENTO')+kv([
+    ['Recebimento conferido',o.receb],['Equipamento embalado',o.embal],['Nº da NFe de remessa',o.nfe],['Forma de devolução',o.formadev],['Previsão de retorno dos padrões',o.prevret],['Agendamento / prazo',o.agend],['Ordem de entrada de referência',o.oent],['Atendente',o.atend],['Entregue por',o.entregue],['Acompanhado por',o.acomp]
+  ].filter(x=>x[1]))+xtraHTML(o,OS_X.filter(d=>!['receb','prevret','embal','nfe','formadev','agend','oent','atend','entregue','acomp'].includes(d[0])));
+  const assinatura=`<div style="display:flex;justify-content:space-between;gap:40px;margin-top:34px"><div style="flex:1;text-align:center;border-top:1px solid #1b2430;padding-top:6px">${esc((o.tecnicos||[])[0]||'Responsável técnico')}<br><small>Conferido por</small></div><div style="flex:1;text-align:center;border-top:1px solid #1b2430;padding-top:6px">${esc(o.entregue||cl.nome||'Cliente')}<br><small>Entregue por</small></div></div>`;
+  const entryTableStyle=`<style>.entry-eq{border:1px solid #cdd6e2;border-radius:7px;margin:10px 0;padding:10px 12px;break-inside:avoid;page-break-inside:avoid}.entry-eq-title{font-size:10px;font-weight:700;color:#1e3a5f;border-bottom:1px solid #d7e0ea;padding-bottom:7px;margin-bottom:8px}.entry-eq-meta{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px 12px;margin-bottom:10px}.entry-eq-info{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}.entry-eq-cell{min-width:0;overflow-wrap:anywhere;word-break:normal}.entry-eq-cell small{display:block;font-size:7.5px;color:#566579;text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px}.entry-eq-cell b,.entry-eq-cell p{font-size:8.8px;line-height:1.35;color:#1b2430;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;margin:0}.entry-meta{display:grid;grid-template-columns:1fr 1fr;gap:5px 15px;margin:6px 0 10px}.entry-meta div{font-size:8.5px;line-height:1.35}.entry-meta b{color:#1e3a5f}</style>`;
+  const equipmentCard=(e,index)=>`<article class="entry-eq"><div class="entry-eq-title">EQUIPAMENTO ${String(index+1).padStart(2,'0')}</div><div class="entry-eq-meta"><div class="entry-eq-cell"><small>Equipamento / identificação</small><b>${esc(e.eq||'Equipamento não identificado')}</b></div><div class="entry-eq-cell"><small>Fabricante / modelo</small><b>${esc([e.marca,e.modelo].filter(Boolean).join(' / ')||'—')}</b></div><div class="entry-eq-cell"><small>Número de série</small><b>${esc(e.serie||'—')}</b></div></div><div class="entry-eq-info"><div class="entry-eq-cell"><small>Condições de recebimento</small><p>${esc([e.cond,e.sol].filter(Boolean).join(' · ')||'Não informado')}</p></div><div class="entry-eq-cell"><small>Defeitos identificados</small><p>${esc(e.def||'Não informado')}</p></div><div class="entry-eq-cell"><small>Acessórios recebidos</small><p>${esc(e.acess||'Não informado')}</p></div><div class="entry-eq-cell"><small>Laudo / observações</small><p>${esc([e.laudo,e.termos].filter(Boolean).join(' · ')||'Não informado')}</p></div></div></article>`;
+  const pg=pgW(ent?'ORDEM DE ENTRADA':'ORDEM DE SERVIÇO',o.num,o.ent);
+  if(ent){
+    // Uma ficha de equipamento por página mantém a sequência legível e evita colunas comprimidas/linhas sobrepostas.
+    const total=Math.max(1,eqs.length);
+    return (eqs.length?eqs:[null]).map((equipamento,pagina)=>{
+      const inicial=pagina===0,final=pagina===total-1;
+      const contexto=inicial
+        ?scS('CLIENTE')+cliBlock(cl)+scS('DADOS DO RECEBIMENTO')+dados+entradaInfo
+        :scS('CONTINUAÇÃO · IDENTIFICAÇÃO')+`<div class="entry-meta"><div><b>Cliente:</b> ${esc(cl.nome||'—')}</div><div><b>Ordem de entrada:</b> ${esc(o.num)}</div><div><b>Data de recebimento:</b> ${fmt(o.ent)}</div><div><b>Equipamento:</b> ${String(pagina+1).padStart(2,'0')} de ${String(total).padStart(2,'0')}</div></div>`;
+      const relacao=scS(inicial?'RELAÇÃO SEQUENCIAL DE EQUIPAMENTOS':'RELAÇÃO SEQUENCIAL DE EQUIPAMENTOS · CONTINUAÇÃO')+
+        (equipamento?equipmentCard(equipamento,pagina):'<p>Nenhum equipamento informado.</p>');
+      return pg(entryTableStyle+contexto+relacao+(final?assinatura:''))(pagina+1,total);
+    }).join('');
+  }
+  const equipamentoHTML=eqs.map((e,i)=>`<div class="rb"><b>Equipamento ${i+1}: ${esc(e.eq)}</b> | Marca: ${esc(e.marca||'—')} | Modelo: ${esc(e.modelo||'—')} | Série: ${esc(e.serie||'—')}${[['Condições',e.cond],['Defeitos',e.def],['Acessórios',e.acess],['Solução',e.sol],['Laudo',e.laudo],['Termos',e.termos]].filter(x=>x[1]).map(x=>`<br><b>${x[0]}:</b> ${esc(x[1])}`).join('')}</div>`).join('');
+  return pg(scS('CLIENTE')+cliBlock(cl)+scS('DADOS DA ORDEM')+dados+xtraHTML(o,OS_X)+scS('EQUIPAMENTOS')+equipamentoHTML+
+    ((o.prd||[]).length?scS('PRODUTOS E PEÇAS')+itensHTML(o.prd,'Produto'):'')+((o.srv||[]).length?scS('SERVIÇOS E MÃO DE OBRA')+itensHTML(o.srv,'Serviço'):'')+endBlock(o)+scS('TOTAL')+(totHTML(o,true)||'<p>Valores sob consulta.</p>')+(o.obs?scS('OBSERVAÇÕES')+`<p>${esc(o.obs)}</p>`:'')+
+    `<div style="display:flex;justify-content:space-between;gap:40px;margin-top:44px"><div style="flex:1;text-align:center;border-top:1px solid #1b2430;padding-top:6px">${esc((o.tecnicos||[])[0]||'Responsável técnico')}<br><small>Técnico responsável</small></div><div style="flex:1;text-align:center;border-top:1px solid #1b2430;padding-top:6px">${esc(o.entregue||cl.nome||'Cliente')}<br><small>Cliente</small></div></div>`)(1,1)
+}
+
 function prevHTML(r){
   const cl=clientesBD.find(c=>c.id==r.cliente)||{},end=r.end||(cl.log?`${cl.log}, ${cl.num||'s/n'} - ${cl.cid||''} - ${cl.uf||''}`:''),chk=r.chk||[],h=Math.ceil(chk.length/2),mk=(c,k)=>c&&c.s===k?'X':'';
   const row=i=>{const a=chk[i],b=chk[i+h];return `<tr><td class="m">${mk(a,'C')}</td><td class="m">${mk(a,'NA')}</td><td class="m">${mk(a,'NC')}</td><td>${esc(a?a.t:'')}</td><td class="m">${mk(b,'C')}</td><td class="m">${mk(b,'NA')}</td><td class="m">${mk(b,'NC')}</td><td>${esc(b?b.t:'')}</td></tr>`};
@@ -2259,7 +2572,7 @@ function docPrev(id){const r=prevBD.find(x=>x.id===id);mostrarDoc(prevHTML(r),fn
 function relOrc(){mostrarDoc(listaHTML('RELATÓRIO DE ORÇAMENTOS','Orçamentos emitidos, com status e valores.',['Nº','Cliente','Data','Validade','Status','Total'],orcBD.map(o=>[esc(o.num),esc(cliNome(o.cliente)),fmt(o.data),fmt(somaDias(o.data,+o.dias||0)),esc(o.status),brl(totaisDe(o).t)])),'Relatorio_orcamentos.pdf')}
 function relOS(){const mes=val('os-mes');mostrarDoc(listaHTML('RELATÓRIO DE ORDENS',mes?`Ordens com entrada em ${mes.split('-').reverse().join('/')}.`:'Todas as ordens.',['Nº','Cliente','Entrada','Saída','Situação','Etapa'],osBD.filter(o=>!mes||(o.ent||'').slice(0,7)===mes).map(o=>[esc(o.num),esc(cliNome(o.cliente)),fmt(o.ent),o.sai?fmt(o.sai):'—',esc(o.sit),esc(o.etapa||'')])),'Relatorio_ordens.pdf')}
 function relPrev(){mostrarDoc(listaHTML('RELATÓRIO DE MANUTENÇÕES PREVENTIVAS','Manutenções realizadas e próximas datas.',['Nº','Cliente','Equipamento','Data','Próxima','Parecer'],prevBD.map(r=>[esc(r.num),esc(cliNome(r.cliente)),esc(r.equip),fmt(r.data),r.prox?fmtMes(r.prox):'—',esc(r.parecer||'')])),'Relatorio_preventivas.pdf')}
-function relProd(){mostrarDoc(listaHTML('RELATÓRIO DE PRODUÇÃO','Ordens de serviço por etapa de produção.',['Nº','Cliente','Equipamento','Prazo','Prioridade','Etapa'],osBD.filter(o=>o.tipo!=='Ordem de entrada').sort((a,b)=>ETAPAS.indexOf(a.etapa||'Recebido')-ETAPAS.indexOf(b.etapa||'Recebido')).map(o=>[esc(o.num),esc(cliNome(o.cliente)),esc((o.eqs||[])[0]?.eq||''),o.prazo?fmt(o.prazo):'—',esc(o.prio||'Normal'),esc(o.etapa||'Recebido')])),'Relatorio_producao.pdf')}
+function relProd(){mostrarDoc(listaHTML('RELATÓRIO GERAL DE PRODUÇÃO','Entradas, ordens de serviço, equipamentos, produtos e serviços por etapa.',['Nº','Tipo','Cliente','Equipamentos e itens','Prazo','Etapa'],[...osBD].sort((a,b)=>ETAPAS.indexOf(a.etapa||'Recebido')-ETAPAS.indexOf(b.etapa||'Recebido')||String(a.ent||'').localeCompare(String(b.ent||''))).map(o=>[esc(o.num),esc(o.tipo),esc(cliNome(o.cliente)),`${(o.eqs||[]).length} equipamento(s) · ${(o.prd||[]).length} produto(s) · ${(o.srv||[]).length} serviço(s)`,o.prazo?fmt(o.prazo):'—',esc(o.etapa||'Recebido')])),'Relatorio_producao.pdf')}
 let DOCN=null;
 async function baixarModal(){if(!DOCN)return baixar(VIS);try{toast('Gerando PDF…');baixarArq(await pdfHtml(DOCN.html),DOCN.nome);toast('Download concluído.',2000)}catch(e){toast('Erro: '+e.message,4000)}}
 
